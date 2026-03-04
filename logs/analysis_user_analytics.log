@@ -1,0 +1,186 @@
+2026-03-03 15:06:55 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 15:06:55 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 15:06:55 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 15:06:55 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 15:06:55 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 15:06:55 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 15:06:55 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 15:06:55 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 15:07:38 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 15:07:38 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 15:12:16 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 15:12:16 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 15:17:17 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 15:17:17 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 15:17:17 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 15:17:17 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 15:17:17 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 15:17:17 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 15:17:17 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 15:17:17 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 15:17:53 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 15:17:53 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 15:17:53 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 15:17:53 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 15:18:08 - analysis.user_analytics - INFO - Finding top 10 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 15:18:08 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 15:18:08 - analysis.user_analytics - INFO - Finding top 15 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 15:18:08 - analysis.user_analytics - INFO - Found 3 top users
+2026-03-03 15:18:08 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 15:18:08 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 15:18:08 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 15:18:08 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 15:18:08 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 15:18:08 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 15:18:08 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 15:18:08 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 15:18:08 - analysis.user_analytics - INFO - Finding top 10 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 15:18:08 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 15:18:08 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 15:18:08 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:10:10 - analysis.user_analytics - INFO - Finding top 10 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:10:10 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:10:10 - analysis.user_analytics - INFO - Finding top 15 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:10:10 - analysis.user_analytics - INFO - Found 3 top users
+2026-03-03 16:10:10 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:10:10 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:10:10 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:10:10 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 16:10:10 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:10:10 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:10:10 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:10:10 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:10:10 - analysis.user_analytics - INFO - Finding top 10 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:10:10 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:10:10 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:10:10 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:15:11 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:15:11 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:16:11 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:16:11 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:18:10 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:18:10 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 16:18:10 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:18:10 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:18:10 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:18:10 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:18:10 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:18:10 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 16:18:10 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:18:10 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:18:30 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:18:30 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 16:18:30 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:18:30 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:18:30 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:18:30 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:18:30 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:18:30 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 16:18:31 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:18:31 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:18:46 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:18:46 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 16:18:46 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:18:46 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:18:46 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:18:46 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:18:46 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:18:46 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 16:18:46 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:18:46 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:19:44 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:19:44 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 16:19:44 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:19:44 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:19:44 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:19:44 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:19:44 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:19:44 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 16:19:44 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:19:44 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:21:13 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:21:13 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 16:21:13 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:21:13 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:21:13 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:21:13 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:21:13 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:21:13 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 16:21:13 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:21:13 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:21:34 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:21:34 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 16:21:34 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:21:34 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:21:34 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:21:34 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:21:34 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:21:34 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 16:21:35 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:21:35 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:23:23 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:23:23 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 16:23:23 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:23:23 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:23:23 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:23:23 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:23:23 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:23:23 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 16:23:23 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:23:23 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:26:23 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:26:23 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 16:26:23 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:26:23 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:26:23 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:26:23 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:26:23 - analysis.user_analytics - INFO - Finding top 5 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:26:23 - analysis.user_analytics - INFO - Found 5 top users
+2026-03-03 16:26:23 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:26:23 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:26:55 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:26:55 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:30:02 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:30:02 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:36:45 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:36:45 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:37:28 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:37:28 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:39:08 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:39:08 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:39:21 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:39:21 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:41:23 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:41:23 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:44:57 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:44:57 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:46:39 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:46:39 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:48:26 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:48:26 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:52:50 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:52:50 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:53:54 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:53:54 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:54:31 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:54:31 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 16:59:16 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 16:59:16 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 17:01:45 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 17:01:45 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 17:23:28 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 17:23:28 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 17:26:09 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 17:26:09 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 17:49:24 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 17:49:24 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 17:52:13 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 17:52:13 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 17:53:05 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 17:53:05 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 17:56:23 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 17:56:23 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 18:00:59 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 18:00:59 - analysis.user_analytics - INFO - Found 8 top users
+2026-03-03 18:01:58 - analysis.user_analytics - INFO - Finding top 50 users (min_trades=10, min_win_rate=0.55)
+2026-03-03 18:01:58 - analysis.user_analytics - INFO - Found 8 top users

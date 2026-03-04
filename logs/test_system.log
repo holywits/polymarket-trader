@@ -1,0 +1,600 @@
+2026-03-03 15:06:54 - test_system - INFO - ======================================================================
+2026-03-03 15:06:54 - test_system - INFO - POLYMARKET TRADING SYSTEM - TEST SUITE
+2026-03-03 15:06:54 - test_system - INFO - ======================================================================
+2026-03-03 15:06:54 - test_system - INFO - Testing imports...
+2026-03-03 15:06:55 - test_system - INFO - ✓ All imports successful
+2026-03-03 15:06:55 - test_system - INFO - 
+Testing database...
+2026-03-03 15:06:55 - test_system - INFO - ✓ Database initialized
+2026-03-03 15:06:55 - test_system - INFO - 
+Testing API...
+2026-03-03 15:06:55 - test_system - INFO - ✓ API initialized
+2026-03-03 15:06:55 - test_system - INFO -   - Users: 10
+2026-03-03 15:06:55 - test_system - INFO -   - Markets: 15
+2026-03-03 15:06:55 - test_system - INFO -   - Trades: 500
+2026-03-03 15:06:55 - test_system - INFO - 
+Testing user analytics...
+2026-03-03 15:06:55 - test_system - INFO - ✓ User analytics working
+2026-03-03 15:06:55 - test_system - INFO -   - Found 5 top users
+2026-03-03 15:06:55 - test_system - INFO -   - Top user: User_J (75.00%)
+2026-03-03 15:06:55 - test_system - INFO - 
+Testing portfolio management...
+2026-03-03 15:06:55 - test_system - INFO - ✓ Portfolio management working
+2026-03-03 15:06:55 - test_system - INFO -   - Initial: $100,000.00
+2026-03-03 15:06:55 - test_system - INFO -   - Positions: 1
+2026-03-03 15:06:55 - test_system - INFO -   - Cash: $99,949.90
+2026-03-03 15:06:55 - test_system - INFO - 
+Testing signal generation...
+2026-03-03 15:06:55 - test_system - INFO - ✓ Signal generation working
+2026-03-03 15:06:55 - test_system - INFO -   - Generated 2 signals
+2026-03-03 15:06:55 - test_system - INFO - 
+Testing backtester...
+2026-03-03 15:06:55 - test_system - INFO - ✓ Backtester working
+2026-03-03 15:06:55 - test_system - INFO -   - Final capital: $579,191.84
+2026-03-03 15:06:55 - test_system - INFO -   - Return: 479.19%
+2026-03-03 15:06:55 - test_system - INFO -   - Trades: 239
+2026-03-03 15:06:55 - test_system - INFO -   - Win rate: 74.06%
+2026-03-03 15:06:55 - test_system - INFO - 
+======================================================================
+2026-03-03 15:06:55 - test_system - INFO - TEST SUMMARY
+2026-03-03 15:06:55 - test_system - INFO - ======================================================================
+2026-03-03 15:06:55 - test_system - INFO - ✓ PASS: Imports
+2026-03-03 15:06:55 - test_system - INFO - ✓ PASS: Database
+2026-03-03 15:06:55 - test_system - INFO - ✓ PASS: API
+2026-03-03 15:06:55 - test_system - INFO - ✓ PASS: User Analytics
+2026-03-03 15:06:55 - test_system - INFO - ✓ PASS: Portfolio Management
+2026-03-03 15:06:55 - test_system - INFO - ✓ PASS: Signal Generation
+2026-03-03 15:06:55 - test_system - INFO - ✓ PASS: Backtester
+2026-03-03 15:06:55 - test_system - INFO - ======================================================================
+2026-03-03 15:06:55 - test_system - INFO - Results: 7/7 tests passed
+2026-03-03 15:06:55 - test_system - INFO - ======================================================================
+2026-03-03 15:06:55 - test_system - INFO - 
+✓ All systems operational!
+2026-03-03 15:17:17 - test_system - INFO - ======================================================================
+2026-03-03 15:17:17 - test_system - INFO - POLYMARKET TRADING SYSTEM - TEST SUITE
+2026-03-03 15:17:17 - test_system - INFO - ======================================================================
+2026-03-03 15:17:17 - test_system - INFO - Testing imports...
+2026-03-03 15:17:17 - test_system - INFO - ✓ All imports successful
+2026-03-03 15:17:17 - test_system - INFO - 
+Testing database...
+2026-03-03 15:17:17 - test_system - INFO - ✓ Database initialized
+2026-03-03 15:17:17 - test_system - INFO - 
+Testing API...
+2026-03-03 15:17:17 - test_system - INFO - ✓ API initialized
+2026-03-03 15:17:17 - test_system - INFO -   - Users: 10
+2026-03-03 15:17:17 - test_system - INFO -   - Markets: 15
+2026-03-03 15:17:17 - test_system - INFO -   - Trades: 500
+2026-03-03 15:17:17 - test_system - INFO - 
+Testing user analytics...
+2026-03-03 15:17:17 - test_system - INFO - ✓ User analytics working
+2026-03-03 15:17:17 - test_system - INFO -   - Found 5 top users
+2026-03-03 15:17:17 - test_system - INFO -   - Top user: User_J (75.00%)
+2026-03-03 15:17:17 - test_system - INFO - 
+Testing portfolio management...
+2026-03-03 15:17:17 - test_system - INFO - ✓ Portfolio management working
+2026-03-03 15:17:17 - test_system - INFO -   - Initial: $100,000.00
+2026-03-03 15:17:17 - test_system - INFO -   - Positions: 1
+2026-03-03 15:17:17 - test_system - INFO -   - Cash: $99,949.90
+2026-03-03 15:17:17 - test_system - INFO - 
+Testing signal generation...
+2026-03-03 15:17:17 - test_system - INFO - ✓ Signal generation working
+2026-03-03 15:17:17 - test_system - INFO -   - Generated 6 signals
+2026-03-03 15:17:17 - test_system - INFO - 
+Testing backtester...
+2026-03-03 15:17:17 - test_system - INFO - ✓ Backtester working
+2026-03-03 15:17:17 - test_system - INFO -   - Final capital: $692,551.96
+2026-03-03 15:17:17 - test_system - INFO -   - Return: 592.55%
+2026-03-03 15:17:17 - test_system - INFO -   - Trades: 257
+2026-03-03 15:17:17 - test_system - INFO -   - Win rate: 75.88%
+2026-03-03 15:17:17 - test_system - INFO - 
+======================================================================
+2026-03-03 15:17:17 - test_system - INFO - TEST SUMMARY
+2026-03-03 15:17:17 - test_system - INFO - ======================================================================
+2026-03-03 15:17:17 - test_system - INFO - ✓ PASS: Imports
+2026-03-03 15:17:17 - test_system - INFO - ✓ PASS: Database
+2026-03-03 15:17:17 - test_system - INFO - ✓ PASS: API
+2026-03-03 15:17:17 - test_system - INFO - ✓ PASS: User Analytics
+2026-03-03 15:17:17 - test_system - INFO - ✓ PASS: Portfolio Management
+2026-03-03 15:17:17 - test_system - INFO - ✓ PASS: Signal Generation
+2026-03-03 15:17:17 - test_system - INFO - ✓ PASS: Backtester
+2026-03-03 15:17:17 - test_system - INFO - ======================================================================
+2026-03-03 15:17:17 - test_system - INFO - Results: 7/7 tests passed
+2026-03-03 15:17:17 - test_system - INFO - ======================================================================
+2026-03-03 15:17:17 - test_system - INFO - 
+✓ All systems operational!
+2026-03-03 16:18:10 - test_system - INFO - ======================================================================
+2026-03-03 16:18:10 - test_system - INFO - POLYMARKET TRADING SYSTEM - TEST SUITE
+2026-03-03 16:18:10 - test_system - INFO - ======================================================================
+2026-03-03 16:18:10 - test_system - INFO - Testing imports...
+2026-03-03 16:18:10 - test_system - INFO - ✓ All imports successful
+2026-03-03 16:18:10 - test_system - INFO - 
+Testing database...
+2026-03-03 16:18:10 - test_system - INFO - ✓ Database initialized
+2026-03-03 16:18:10 - test_system - INFO - 
+Testing API...
+2026-03-03 16:18:10 - test_system - INFO - ✓ API initialized
+2026-03-03 16:18:10 - test_system - INFO -   - Users: 10
+2026-03-03 16:18:10 - test_system - INFO -   - Markets: 15
+2026-03-03 16:18:10 - test_system - INFO -   - Trades: 500
+2026-03-03 16:18:10 - test_system - INFO - 
+Testing user analytics...
+2026-03-03 16:18:10 - test_system - INFO - ✓ User analytics working
+2026-03-03 16:18:10 - test_system - INFO -   - Found 5 top users
+2026-03-03 16:18:10 - test_system - INFO -   - Top user: User_J (75.00%)
+2026-03-03 16:18:10 - test_system - INFO - 
+Testing portfolio management...
+2026-03-03 16:18:10 - test_system - INFO - ✓ Portfolio management working
+2026-03-03 16:18:10 - test_system - INFO -   - Initial: $100,000.00
+2026-03-03 16:18:10 - test_system - INFO -   - Positions: 1
+2026-03-03 16:18:10 - test_system - INFO -   - Cash: $99,949.90
+2026-03-03 16:18:10 - test_system - INFO - 
+Testing signal generation...
+2026-03-03 16:18:10 - test_system - INFO - ✓ Signal generation working
+2026-03-03 16:18:10 - test_system - INFO -   - Generated 5 signals
+2026-03-03 16:18:10 - test_system - INFO - 
+Testing backtester...
+2026-03-03 16:18:10 - test_system - INFO - ✓ Backtester working
+2026-03-03 16:18:10 - test_system - INFO -   - Final capital: $584,820.10
+2026-03-03 16:18:10 - test_system - INFO -   - Return: 484.82%
+2026-03-03 16:18:10 - test_system - INFO -   - Trades: 253
+2026-03-03 16:18:10 - test_system - INFO -   - Win rate: 70.36%
+2026-03-03 16:18:10 - test_system - INFO - 
+Testing config manager...
+2026-03-03 16:18:10 - test_system - ERROR - ✗ ConfigManager test failed: name 'b' is not defined
+2026-03-03 16:18:10 - test_system - INFO - 
+Testing web UI import and scheduler...
+2026-03-03 16:18:10 - test_system - INFO - ✓ Scheduler thread alive: True
+2026-03-03 16:18:10 - test_system - INFO - 
+======================================================================
+2026-03-03 16:18:10 - test_system - INFO - TEST SUMMARY
+2026-03-03 16:18:10 - test_system - INFO - ======================================================================
+2026-03-03 16:18:10 - test_system - INFO - ✓ PASS: Imports
+2026-03-03 16:18:10 - test_system - INFO - ✓ PASS: Database
+2026-03-03 16:18:10 - test_system - INFO - ✓ PASS: API
+2026-03-03 16:18:10 - test_system - INFO - ✓ PASS: User Analytics
+2026-03-03 16:18:10 - test_system - INFO - ✓ PASS: Portfolio Management
+2026-03-03 16:18:10 - test_system - INFO - ✓ PASS: Signal Generation
+2026-03-03 16:18:10 - test_system - INFO - ✓ PASS: Backtester
+2026-03-03 16:18:10 - test_system - INFO - ✗ FAIL: Config Manager
+2026-03-03 16:18:10 - test_system - INFO - ✓ PASS: Web UI import
+2026-03-03 16:18:10 - test_system - INFO - ======================================================================
+2026-03-03 16:18:10 - test_system - INFO - Results: 8/9 tests passed
+2026-03-03 16:18:10 - test_system - INFO - ======================================================================
+2026-03-03 16:18:10 - test_system - ERROR - 
+✗ 1 test(s) failed
+2026-03-03 16:18:30 - test_system - INFO - ======================================================================
+2026-03-03 16:18:30 - test_system - INFO - POLYMARKET TRADING SYSTEM - TEST SUITE
+2026-03-03 16:18:30 - test_system - INFO - ======================================================================
+2026-03-03 16:18:30 - test_system - INFO - Testing imports...
+2026-03-03 16:18:30 - test_system - INFO - ✓ All imports successful
+2026-03-03 16:18:30 - test_system - INFO - 
+Testing database...
+2026-03-03 16:18:30 - test_system - INFO - ✓ Database initialized
+2026-03-03 16:18:30 - test_system - INFO - 
+Testing API...
+2026-03-03 16:18:30 - test_system - INFO - ✓ API initialized
+2026-03-03 16:18:30 - test_system - INFO -   - Users: 10
+2026-03-03 16:18:30 - test_system - INFO -   - Markets: 15
+2026-03-03 16:18:30 - test_system - INFO -   - Trades: 500
+2026-03-03 16:18:30 - test_system - INFO - 
+Testing user analytics...
+2026-03-03 16:18:30 - test_system - INFO - ✓ User analytics working
+2026-03-03 16:18:30 - test_system - INFO -   - Found 5 top users
+2026-03-03 16:18:30 - test_system - INFO -   - Top user: User_J (75.00%)
+2026-03-03 16:18:30 - test_system - INFO - 
+Testing portfolio management...
+2026-03-03 16:18:30 - test_system - INFO - ✓ Portfolio management working
+2026-03-03 16:18:30 - test_system - INFO -   - Initial: $100,000.00
+2026-03-03 16:18:30 - test_system - INFO -   - Positions: 1
+2026-03-03 16:18:30 - test_system - INFO -   - Cash: $99,949.90
+2026-03-03 16:18:30 - test_system - INFO - 
+Testing signal generation...
+2026-03-03 16:18:30 - test_system - INFO - ✓ Signal generation working
+2026-03-03 16:18:30 - test_system - INFO -   - Generated 2 signals
+2026-03-03 16:18:30 - test_system - INFO - 
+Testing backtester...
+2026-03-03 16:18:30 - test_system - INFO - ✓ Backtester working
+2026-03-03 16:18:30 - test_system - INFO -   - Final capital: $465,132.41
+2026-03-03 16:18:30 - test_system - INFO -   - Return: 365.13%
+2026-03-03 16:18:30 - test_system - INFO -   - Trades: 259
+2026-03-03 16:18:30 - test_system - INFO -   - Win rate: 59.85%
+2026-03-03 16:18:30 - test_system - INFO - 
+Testing config manager...
+2026-03-03 16:18:30 - test_system - INFO - ✓ ConfigManager updated value to None
+2026-03-03 16:18:30 - test_system - INFO - 
+Testing web UI import and scheduler...
+2026-03-03 16:18:31 - test_system - INFO - ✓ Scheduler thread alive: True
+2026-03-03 16:18:31 - test_system - INFO - 
+======================================================================
+2026-03-03 16:18:31 - test_system - INFO - TEST SUMMARY
+2026-03-03 16:18:31 - test_system - INFO - ======================================================================
+2026-03-03 16:18:31 - test_system - INFO - ✓ PASS: Imports
+2026-03-03 16:18:31 - test_system - INFO - ✓ PASS: Database
+2026-03-03 16:18:31 - test_system - INFO - ✓ PASS: API
+2026-03-03 16:18:31 - test_system - INFO - ✓ PASS: User Analytics
+2026-03-03 16:18:31 - test_system - INFO - ✓ PASS: Portfolio Management
+2026-03-03 16:18:31 - test_system - INFO - ✓ PASS: Signal Generation
+2026-03-03 16:18:31 - test_system - INFO - ✓ PASS: Backtester
+2026-03-03 16:18:31 - test_system - INFO - ✗ FAIL: Config Manager
+2026-03-03 16:18:31 - test_system - INFO - ✓ PASS: Web UI import
+2026-03-03 16:18:31 - test_system - INFO - ======================================================================
+2026-03-03 16:18:31 - test_system - INFO - Results: 8/9 tests passed
+2026-03-03 16:18:31 - test_system - INFO - ======================================================================
+2026-03-03 16:18:31 - test_system - ERROR - 
+✗ 1 test(s) failed
+2026-03-03 16:18:46 - test_system - INFO - ======================================================================
+2026-03-03 16:18:46 - test_system - INFO - POLYMARKET TRADING SYSTEM - TEST SUITE
+2026-03-03 16:18:46 - test_system - INFO - ======================================================================
+2026-03-03 16:18:46 - test_system - INFO - Testing imports...
+2026-03-03 16:18:46 - test_system - INFO - ✓ All imports successful
+2026-03-03 16:18:46 - test_system - INFO - 
+Testing database...
+2026-03-03 16:18:46 - test_system - INFO - ✓ Database initialized
+2026-03-03 16:18:46 - test_system - INFO - 
+Testing API...
+2026-03-03 16:18:46 - test_system - INFO - ✓ API initialized
+2026-03-03 16:18:46 - test_system - INFO -   - Users: 10
+2026-03-03 16:18:46 - test_system - INFO -   - Markets: 15
+2026-03-03 16:18:46 - test_system - INFO -   - Trades: 500
+2026-03-03 16:18:46 - test_system - INFO - 
+Testing user analytics...
+2026-03-03 16:18:46 - test_system - INFO - ✓ User analytics working
+2026-03-03 16:18:46 - test_system - INFO -   - Found 5 top users
+2026-03-03 16:18:46 - test_system - INFO -   - Top user: User_J (75.00%)
+2026-03-03 16:18:46 - test_system - INFO - 
+Testing portfolio management...
+2026-03-03 16:18:46 - test_system - INFO - ✓ Portfolio management working
+2026-03-03 16:18:46 - test_system - INFO -   - Initial: $100,000.00
+2026-03-03 16:18:46 - test_system - INFO -   - Positions: 1
+2026-03-03 16:18:46 - test_system - INFO -   - Cash: $99,949.90
+2026-03-03 16:18:46 - test_system - INFO - 
+Testing signal generation...
+2026-03-03 16:18:46 - test_system - INFO - ✓ Signal generation working
+2026-03-03 16:18:46 - test_system - INFO -   - Generated 7 signals
+2026-03-03 16:18:46 - test_system - INFO - 
+Testing backtester...
+2026-03-03 16:18:46 - test_system - INFO - ✓ Backtester working
+2026-03-03 16:18:46 - test_system - INFO -   - Final capital: $573,193.42
+2026-03-03 16:18:46 - test_system - INFO -   - Return: 473.19%
+2026-03-03 16:18:46 - test_system - INFO -   - Trades: 262
+2026-03-03 16:18:46 - test_system - INFO -   - Win rate: 67.18%
+2026-03-03 16:18:46 - test_system - INFO - 
+Testing config manager...
+2026-03-03 16:18:46 - test_system - ERROR - ✗ ConfigManager test failed: name 'J3' is not defined
+2026-03-03 16:18:46 - test_system - INFO - 
+Testing web UI import and scheduler...
+2026-03-03 16:18:46 - test_system - INFO - ✓ Scheduler thread alive: True
+2026-03-03 16:18:46 - test_system - INFO - 
+======================================================================
+2026-03-03 16:18:46 - test_system - INFO - TEST SUMMARY
+2026-03-03 16:18:46 - test_system - INFO - ======================================================================
+2026-03-03 16:18:46 - test_system - INFO - ✓ PASS: Imports
+2026-03-03 16:18:46 - test_system - INFO - ✓ PASS: Database
+2026-03-03 16:18:46 - test_system - INFO - ✓ PASS: API
+2026-03-03 16:18:46 - test_system - INFO - ✓ PASS: User Analytics
+2026-03-03 16:18:46 - test_system - INFO - ✓ PASS: Portfolio Management
+2026-03-03 16:18:46 - test_system - INFO - ✓ PASS: Signal Generation
+2026-03-03 16:18:46 - test_system - INFO - ✓ PASS: Backtester
+2026-03-03 16:18:46 - test_system - INFO - ✗ FAIL: Config Manager
+2026-03-03 16:18:46 - test_system - INFO - ✓ PASS: Web UI import
+2026-03-03 16:18:46 - test_system - INFO - ======================================================================
+2026-03-03 16:18:46 - test_system - INFO - Results: 8/9 tests passed
+2026-03-03 16:18:46 - test_system - INFO - ======================================================================
+2026-03-03 16:18:46 - test_system - ERROR - 
+✗ 1 test(s) failed
+2026-03-03 16:19:43 - test_system - INFO - ======================================================================
+2026-03-03 16:19:43 - test_system - INFO - POLYMARKET TRADING SYSTEM - TEST SUITE
+2026-03-03 16:19:43 - test_system - INFO - ======================================================================
+2026-03-03 16:19:43 - test_system - INFO - Testing imports...
+2026-03-03 16:19:44 - test_system - INFO - ✓ All imports successful
+2026-03-03 16:19:44 - test_system - INFO - 
+Testing database...
+2026-03-03 16:19:44 - test_system - INFO - ✓ Database initialized
+2026-03-03 16:19:44 - test_system - INFO - 
+Testing API...
+2026-03-03 16:19:44 - test_system - INFO - ✓ API initialized
+2026-03-03 16:19:44 - test_system - INFO -   - Users: 10
+2026-03-03 16:19:44 - test_system - INFO -   - Markets: 15
+2026-03-03 16:19:44 - test_system - INFO -   - Trades: 500
+2026-03-03 16:19:44 - test_system - INFO - 
+Testing user analytics...
+2026-03-03 16:19:44 - test_system - INFO - ✓ User analytics working
+2026-03-03 16:19:44 - test_system - INFO -   - Found 5 top users
+2026-03-03 16:19:44 - test_system - INFO -   - Top user: User_J (75.00%)
+2026-03-03 16:19:44 - test_system - INFO - 
+Testing portfolio management...
+2026-03-03 16:19:44 - test_system - INFO - ✓ Portfolio management working
+2026-03-03 16:19:44 - test_system - INFO -   - Initial: $100,000.00
+2026-03-03 16:19:44 - test_system - INFO -   - Positions: 1
+2026-03-03 16:19:44 - test_system - INFO -   - Cash: $99,949.90
+2026-03-03 16:19:44 - test_system - INFO - 
+Testing signal generation...
+2026-03-03 16:19:44 - test_system - INFO - ✓ Signal generation working
+2026-03-03 16:19:44 - test_system - INFO -   - Generated 3 signals
+2026-03-03 16:19:44 - test_system - INFO - 
+Testing backtester...
+2026-03-03 16:19:44 - test_system - INFO - ✓ Backtester working
+2026-03-03 16:19:44 - test_system - INFO -   - Final capital: $540,049.09
+2026-03-03 16:19:44 - test_system - INFO -   - Return: 440.05%
+2026-03-03 16:19:44 - test_system - INFO -   - Trades: 255
+2026-03-03 16:19:44 - test_system - INFO -   - Win rate: 66.67%
+2026-03-03 16:19:44 - test_system - INFO - 
+Testing config manager...
+2026-03-03 16:19:44 - test_system - INFO - ✓ ConfigManager updated value to 123
+2026-03-03 16:19:44 - test_system - INFO - 
+Testing web UI import and scheduler...
+2026-03-03 16:19:44 - test_system - INFO - ✓ Scheduler thread alive: True
+2026-03-03 16:19:44 - test_system - INFO - 
+======================================================================
+2026-03-03 16:19:44 - test_system - INFO - TEST SUMMARY
+2026-03-03 16:19:44 - test_system - INFO - ======================================================================
+2026-03-03 16:19:44 - test_system - INFO - ✓ PASS: Imports
+2026-03-03 16:19:44 - test_system - INFO - ✓ PASS: Database
+2026-03-03 16:19:44 - test_system - INFO - ✓ PASS: API
+2026-03-03 16:19:44 - test_system - INFO - ✓ PASS: User Analytics
+2026-03-03 16:19:44 - test_system - INFO - ✓ PASS: Portfolio Management
+2026-03-03 16:19:44 - test_system - INFO - ✓ PASS: Signal Generation
+2026-03-03 16:19:44 - test_system - INFO - ✓ PASS: Backtester
+2026-03-03 16:19:44 - test_system - INFO - ✓ PASS: Config Manager
+2026-03-03 16:19:44 - test_system - INFO - ✓ PASS: Web UI import
+2026-03-03 16:19:44 - test_system - INFO - ======================================================================
+2026-03-03 16:19:44 - test_system - INFO - Results: 9/9 tests passed
+2026-03-03 16:19:44 - test_system - INFO - ======================================================================
+2026-03-03 16:19:44 - test_system - INFO - 
+✓ All systems operational!
+2026-03-03 16:21:13 - test_system - INFO - ======================================================================
+2026-03-03 16:21:13 - test_system - INFO - POLYMARKET TRADING SYSTEM - TEST SUITE
+2026-03-03 16:21:13 - test_system - INFO - ======================================================================
+2026-03-03 16:21:13 - test_system - INFO - Testing imports...
+2026-03-03 16:21:13 - test_system - INFO - ✓ All imports successful
+2026-03-03 16:21:13 - test_system - INFO - 
+Testing database...
+2026-03-03 16:21:13 - test_system - INFO - ✓ Database initialized
+2026-03-03 16:21:13 - test_system - INFO - 
+Testing API...
+2026-03-03 16:21:13 - test_system - INFO - ✓ API initialized
+2026-03-03 16:21:13 - test_system - INFO -   - Users: 10
+2026-03-03 16:21:13 - test_system - INFO -   - Markets: 15
+2026-03-03 16:21:13 - test_system - INFO -   - Trades: 500
+2026-03-03 16:21:13 - test_system - INFO - 
+Testing user analytics...
+2026-03-03 16:21:13 - test_system - INFO - ✓ User analytics working
+2026-03-03 16:21:13 - test_system - INFO -   - Found 5 top users
+2026-03-03 16:21:13 - test_system - INFO -   - Top user: User_J (75.00%)
+2026-03-03 16:21:13 - test_system - INFO - 
+Testing portfolio management...
+2026-03-03 16:21:13 - test_system - INFO - ✓ Portfolio management working
+2026-03-03 16:21:13 - test_system - INFO -   - Initial: $100,000.00
+2026-03-03 16:21:13 - test_system - INFO -   - Positions: 1
+2026-03-03 16:21:13 - test_system - INFO -   - Cash: $99,949.90
+2026-03-03 16:21:13 - test_system - INFO - 
+Testing signal generation...
+2026-03-03 16:21:13 - test_system - INFO - ✓ Signal generation working
+2026-03-03 16:21:13 - test_system - INFO -   - Generated 5 signals
+2026-03-03 16:21:13 - test_system - INFO - 
+Testing backtester...
+2026-03-03 16:21:13 - test_system - INFO - ✓ Backtester working
+2026-03-03 16:21:13 - test_system - INFO -   - Final capital: $602,516.99
+2026-03-03 16:21:13 - test_system - INFO -   - Return: 502.52%
+2026-03-03 16:21:13 - test_system - INFO -   - Trades: 255
+2026-03-03 16:21:13 - test_system - INFO -   - Win rate: 70.98%
+2026-03-03 16:21:13 - test_system - INFO - 
+Testing config manager...
+2026-03-03 16:21:13 - test_system - INFO - ✓ ConfigManager updated value to 123
+2026-03-03 16:21:13 - test_system - INFO - 
+Testing web UI import and scheduler...
+2026-03-03 16:21:13 - test_system - INFO - ✓ Scheduler thread alive: True
+2026-03-03 16:21:13 - test_system - INFO - 
+Testing web UI routes...
+2026-03-03 16:21:13 - test_system - ERROR - ✗ Web routes test failed: module 'web.app' has no attribute 'test_client'
+2026-03-03 16:21:13 - test_system - INFO - 
+======================================================================
+2026-03-03 16:21:13 - test_system - INFO - TEST SUMMARY
+2026-03-03 16:21:13 - test_system - INFO - ======================================================================
+2026-03-03 16:21:13 - test_system - INFO - ✓ PASS: Imports
+2026-03-03 16:21:13 - test_system - INFO - ✓ PASS: Database
+2026-03-03 16:21:13 - test_system - INFO - ✓ PASS: API
+2026-03-03 16:21:13 - test_system - INFO - ✓ PASS: User Analytics
+2026-03-03 16:21:13 - test_system - INFO - ✓ PASS: Portfolio Management
+2026-03-03 16:21:13 - test_system - INFO - ✓ PASS: Signal Generation
+2026-03-03 16:21:13 - test_system - INFO - ✓ PASS: Backtester
+2026-03-03 16:21:13 - test_system - INFO - ✓ PASS: Config Manager
+2026-03-03 16:21:13 - test_system - INFO - ✓ PASS: Web UI import
+2026-03-03 16:21:13 - test_system - INFO - ✗ FAIL: Web routes
+2026-03-03 16:21:13 - test_system - INFO - ======================================================================
+2026-03-03 16:21:13 - test_system - INFO - Results: 9/10 tests passed
+2026-03-03 16:21:13 - test_system - INFO - ======================================================================
+2026-03-03 16:21:13 - test_system - ERROR - 
+✗ 1 test(s) failed
+2026-03-03 16:21:34 - test_system - INFO - ======================================================================
+2026-03-03 16:21:34 - test_system - INFO - POLYMARKET TRADING SYSTEM - TEST SUITE
+2026-03-03 16:21:34 - test_system - INFO - ======================================================================
+2026-03-03 16:21:34 - test_system - INFO - Testing imports...
+2026-03-03 16:21:34 - test_system - INFO - ✓ All imports successful
+2026-03-03 16:21:34 - test_system - INFO - 
+Testing database...
+2026-03-03 16:21:34 - test_system - INFO - ✓ Database initialized
+2026-03-03 16:21:34 - test_system - INFO - 
+Testing API...
+2026-03-03 16:21:34 - test_system - INFO - ✓ API initialized
+2026-03-03 16:21:34 - test_system - INFO -   - Users: 10
+2026-03-03 16:21:34 - test_system - INFO -   - Markets: 15
+2026-03-03 16:21:34 - test_system - INFO -   - Trades: 500
+2026-03-03 16:21:34 - test_system - INFO - 
+Testing user analytics...
+2026-03-03 16:21:34 - test_system - INFO - ✓ User analytics working
+2026-03-03 16:21:34 - test_system - INFO -   - Found 5 top users
+2026-03-03 16:21:34 - test_system - INFO -   - Top user: User_J (75.00%)
+2026-03-03 16:21:34 - test_system - INFO - 
+Testing portfolio management...
+2026-03-03 16:21:34 - test_system - INFO - ✓ Portfolio management working
+2026-03-03 16:21:34 - test_system - INFO -   - Initial: $100,000.00
+2026-03-03 16:21:34 - test_system - INFO -   - Positions: 1
+2026-03-03 16:21:34 - test_system - INFO -   - Cash: $99,949.90
+2026-03-03 16:21:34 - test_system - INFO - 
+Testing signal generation...
+2026-03-03 16:21:34 - test_system - INFO - ✓ Signal generation working
+2026-03-03 16:21:34 - test_system - INFO -   - Generated 5 signals
+2026-03-03 16:21:34 - test_system - INFO - 
+Testing backtester...
+2026-03-03 16:21:34 - test_system - INFO - ✓ Backtester working
+2026-03-03 16:21:34 - test_system - INFO -   - Final capital: $508,750.07
+2026-03-03 16:21:34 - test_system - INFO -   - Return: 408.75%
+2026-03-03 16:21:34 - test_system - INFO -   - Trades: 255
+2026-03-03 16:21:34 - test_system - INFO -   - Win rate: 64.31%
+2026-03-03 16:21:34 - test_system - INFO - 
+Testing config manager...
+2026-03-03 16:21:34 - test_system - INFO - ✓ ConfigManager updated value to 123
+2026-03-03 16:21:34 - test_system - INFO - 
+Testing web UI import and scheduler...
+2026-03-03 16:21:35 - test_system - INFO - ✓ Scheduler thread alive: True
+2026-03-03 16:21:35 - test_system - INFO - 
+Testing web UI routes...
+2026-03-03 16:21:35 - test_system - INFO - ✓ Web routes responded OK
+2026-03-03 16:21:35 - test_system - INFO - 
+======================================================================
+2026-03-03 16:21:35 - test_system - INFO - TEST SUMMARY
+2026-03-03 16:21:35 - test_system - INFO - ======================================================================
+2026-03-03 16:21:35 - test_system - INFO - ✓ PASS: Imports
+2026-03-03 16:21:35 - test_system - INFO - ✓ PASS: Database
+2026-03-03 16:21:35 - test_system - INFO - ✓ PASS: API
+2026-03-03 16:21:35 - test_system - INFO - ✓ PASS: User Analytics
+2026-03-03 16:21:35 - test_system - INFO - ✓ PASS: Portfolio Management
+2026-03-03 16:21:35 - test_system - INFO - ✓ PASS: Signal Generation
+2026-03-03 16:21:35 - test_system - INFO - ✓ PASS: Backtester
+2026-03-03 16:21:35 - test_system - INFO - ✓ PASS: Config Manager
+2026-03-03 16:21:35 - test_system - INFO - ✓ PASS: Web UI import
+2026-03-03 16:21:35 - test_system - INFO - ✓ PASS: Web routes
+2026-03-03 16:21:35 - test_system - INFO - ======================================================================
+2026-03-03 16:21:35 - test_system - INFO - Results: 10/10 tests passed
+2026-03-03 16:21:35 - test_system - INFO - ======================================================================
+2026-03-03 16:21:35 - test_system - INFO - 
+✓ All systems operational!
+2026-03-03 16:23:23 - test_system - INFO - ======================================================================
+2026-03-03 16:23:23 - test_system - INFO - POLYMARKET TRADING SYSTEM - TEST SUITE
+2026-03-03 16:23:23 - test_system - INFO - ======================================================================
+2026-03-03 16:23:23 - test_system - INFO - Testing imports...
+2026-03-03 16:23:23 - test_system - INFO - ✓ All imports successful
+2026-03-03 16:23:23 - test_system - INFO - 
+Testing database...
+2026-03-03 16:23:23 - test_system - INFO - ✓ Database initialized
+2026-03-03 16:23:23 - test_system - INFO - 
+Testing API...
+2026-03-03 16:23:23 - test_system - INFO - ✓ API initialized
+2026-03-03 16:23:23 - test_system - INFO -   - Users: 10
+2026-03-03 16:23:23 - test_system - INFO -   - Markets: 15
+2026-03-03 16:23:23 - test_system - INFO -   - Trades: 500
+2026-03-03 16:23:23 - test_system - INFO - 
+Testing user analytics...
+2026-03-03 16:23:23 - test_system - INFO - ✓ User analytics working
+2026-03-03 16:23:23 - test_system - INFO -   - Found 5 top users
+2026-03-03 16:23:23 - test_system - INFO -   - Top user: User_J (75.00%)
+2026-03-03 16:23:23 - test_system - INFO - 
+Testing portfolio management...
+2026-03-03 16:23:23 - test_system - INFO - ✓ Portfolio management working
+2026-03-03 16:23:23 - test_system - INFO -   - Initial: $100,000.00
+2026-03-03 16:23:23 - test_system - INFO -   - Positions: 1
+2026-03-03 16:23:23 - test_system - INFO -   - Cash: $99,949.90
+2026-03-03 16:23:23 - test_system - INFO - 
+Testing signal generation...
+2026-03-03 16:23:23 - test_system - INFO - ✓ Signal generation working
+2026-03-03 16:23:23 - test_system - INFO -   - Generated 3 signals
+2026-03-03 16:23:23 - test_system - INFO - 
+Testing backtester...
+2026-03-03 16:23:23 - test_system - INFO - ✓ Backtester working
+2026-03-03 16:23:23 - test_system - INFO -   - Final capital: $545,482.42
+2026-03-03 16:23:23 - test_system - INFO -   - Return: 445.48%
+2026-03-03 16:23:23 - test_system - INFO -   - Trades: 252
+2026-03-03 16:23:23 - test_system - INFO -   - Win rate: 67.86%
+2026-03-03 16:23:23 - test_system - INFO - 
+Testing config manager...
+2026-03-03 16:23:23 - test_system - INFO - ✓ ConfigManager updated value to 123
+2026-03-03 16:23:23 - test_system - INFO - 
+Testing web UI import and scheduler...
+2026-03-03 16:23:23 - test_system - INFO - ✓ Scheduler thread alive: True
+2026-03-03 16:23:23 - test_system - INFO - 
+Testing web UI routes...
+2026-03-03 16:23:23 - test_system - INFO - ✓ Web routes responded OK
+2026-03-03 16:23:23 - test_system - INFO - 
+======================================================================
+2026-03-03 16:23:23 - test_system - INFO - TEST SUMMARY
+2026-03-03 16:23:23 - test_system - INFO - ======================================================================
+2026-03-03 16:23:23 - test_system - INFO - ✓ PASS: Imports
+2026-03-03 16:23:23 - test_system - INFO - ✓ PASS: Database
+2026-03-03 16:23:23 - test_system - INFO - ✓ PASS: API
+2026-03-03 16:23:23 - test_system - INFO - ✓ PASS: User Analytics
+2026-03-03 16:23:23 - test_system - INFO - ✓ PASS: Portfolio Management
+2026-03-03 16:23:23 - test_system - INFO - ✓ PASS: Signal Generation
+2026-03-03 16:23:23 - test_system - INFO - ✓ PASS: Backtester
+2026-03-03 16:23:23 - test_system - INFO - ✓ PASS: Config Manager
+2026-03-03 16:23:23 - test_system - INFO - ✓ PASS: Web UI import
+2026-03-03 16:23:23 - test_system - INFO - ✓ PASS: Web routes
+2026-03-03 16:23:23 - test_system - INFO - ======================================================================
+2026-03-03 16:23:23 - test_system - INFO - Results: 10/10 tests passed
+2026-03-03 16:23:23 - test_system - INFO - ======================================================================
+2026-03-03 16:23:23 - test_system - INFO - 
+✓ All systems operational!
+2026-03-03 16:26:23 - test_system - INFO - ======================================================================
+2026-03-03 16:26:23 - test_system - INFO - POLYMARKET TRADING SYSTEM - TEST SUITE
+2026-03-03 16:26:23 - test_system - INFO - ======================================================================
+2026-03-03 16:26:23 - test_system - INFO - Testing imports...
+2026-03-03 16:26:23 - test_system - INFO - ✓ All imports successful
+2026-03-03 16:26:23 - test_system - INFO - 
+Testing database...
+2026-03-03 16:26:23 - test_system - INFO - ✓ Database initialized
+2026-03-03 16:26:23 - test_system - INFO - 
+Testing API...
+2026-03-03 16:26:23 - test_system - INFO - ✓ API initialized
+2026-03-03 16:26:23 - test_system - INFO -   - Users: 10
+2026-03-03 16:26:23 - test_system - INFO -   - Markets: 15
+2026-03-03 16:26:23 - test_system - INFO -   - Trades: 500
+2026-03-03 16:26:23 - test_system - INFO - 
+Testing user analytics...
+2026-03-03 16:26:23 - test_system - INFO - ✓ User analytics working
+2026-03-03 16:26:23 - test_system - INFO -   - Found 5 top users
+2026-03-03 16:26:23 - test_system - INFO -   - Top user: User_J (75.00%)
+2026-03-03 16:26:23 - test_system - INFO - 
+Testing portfolio management...
+2026-03-03 16:26:23 - test_system - INFO - ✓ Portfolio management working
+2026-03-03 16:26:23 - test_system - INFO -   - Initial: $100,000.00
+2026-03-03 16:26:23 - test_system - INFO -   - Positions: 1
+2026-03-03 16:26:23 - test_system - INFO -   - Cash: $99,949.90
+2026-03-03 16:26:23 - test_system - INFO - 
+Testing signal generation...
+2026-03-03 16:26:23 - test_system - INFO - ✓ Signal generation working
+2026-03-03 16:26:23 - test_system - INFO -   - Generated 2 signals
+2026-03-03 16:26:23 - test_system - INFO - 
+Testing backtester...
+2026-03-03 16:26:23 - test_system - INFO - ✓ Backtester working
+2026-03-03 16:26:23 - test_system - INFO -   - Final capital: $561,932.74
+2026-03-03 16:26:23 - test_system - INFO -   - Return: 461.93%
+2026-03-03 16:26:23 - test_system - INFO -   - Trades: 259
+2026-03-03 16:26:23 - test_system - INFO -   - Win rate: 67.18%
+2026-03-03 16:26:23 - test_system - INFO - 
+Testing config manager...
+2026-03-03 16:26:23 - test_system - INFO - ✓ ConfigManager updated value to 123
+2026-03-03 16:26:23 - test_system - INFO - 
+Testing web UI import and scheduler...
+2026-03-03 16:26:23 - test_system - INFO - ✓ Scheduler thread alive: True
+2026-03-03 16:26:23 - test_system - INFO - 
+Testing web UI routes...
+2026-03-03 16:26:23 - test_system - INFO - ✓ Web routes responded OK
+2026-03-03 16:26:23 - test_system - INFO - 
+======================================================================
+2026-03-03 16:26:23 - test_system - INFO - TEST SUMMARY
+2026-03-03 16:26:23 - test_system - INFO - ======================================================================
+2026-03-03 16:26:23 - test_system - INFO - ✓ PASS: Imports
+2026-03-03 16:26:23 - test_system - INFO - ✓ PASS: Database
+2026-03-03 16:26:23 - test_system - INFO - ✓ PASS: API
+2026-03-03 16:26:23 - test_system - INFO - ✓ PASS: User Analytics
+2026-03-03 16:26:23 - test_system - INFO - ✓ PASS: Portfolio Management
+2026-03-03 16:26:23 - test_system - INFO - ✓ PASS: Signal Generation
+2026-03-03 16:26:23 - test_system - INFO - ✓ PASS: Backtester
+2026-03-03 16:26:23 - test_system - INFO - ✓ PASS: Config Manager
+2026-03-03 16:26:23 - test_system - INFO - ✓ PASS: Web UI import
+2026-03-03 16:26:23 - test_system - INFO - ✓ PASS: Web routes
+2026-03-03 16:26:23 - test_system - INFO - ======================================================================
+2026-03-03 16:26:23 - test_system - INFO - Results: 10/10 tests passed
+2026-03-03 16:26:23 - test_system - INFO - ======================================================================
+2026-03-03 16:26:23 - test_system - INFO - 
+✓ All systems operational!

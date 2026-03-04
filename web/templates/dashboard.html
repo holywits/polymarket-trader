@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polymarket Trading Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Polymarket Trading Dashboard</h1>
+      <p class="header-subtitle">Real-time portfolio monitoring and automated trading</p>
+    </header>
+
+    <!-- Flash Messages -->
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        <div class="messages">
+          {% for category, message in messages %}
+            <div class="alert alert-{{ 'success' if category == 'message' else 'error' }}">
+              {{ message }}
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endwith %}
+
+    <!-- Portfolio Summary -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="card-title">Portfolio Summary</h2>
+      </div>
+      <div class="portfolio-grid">
+        <div class="stat-box">
+          <div class="stat-label">Initial Capital</div>
+          <div class="stat-value">${{ "%.2f"|format(portfolio.initial_capital) }}</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Current Cash</div>
+          <div class="stat-value">${{ "%.2f"|format(portfolio.current_cash) }}</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Total Portfolio Value</div>
+          <div class="stat-value">${{ "%.2f"|format(portfolio.total_portfolio_value) }}</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Total Return</div>
+          <div class="stat-value {% if portfolio.total_return_percent >= 0 %}stat-positive{% else %}stat-negative{% endif %}">
+            {{ "%.2f"|format(portfolio.total_return_percent) }}%
+          </div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Open Positions</div>
+          <div class="stat-value">{{ portfolio.open_positions }}</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Total Trades</div>
+          <div class="stat-value">{{ portfolio.total_trades }}</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scheduler Status -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="card-title">Scheduler Status</h2>
+        <span class="card-badge {% if _scheduler_running %}badge-active{% else %}badge-inactive{% endif %}">
+          {{ 'Running' if _scheduler_running else 'Stopped' }}
+        </span>
+      </div>
+      <div class="scheduler-status">
+        <div class="status-item">
+          <div class="status-label">Current State</div>
+          <div class="status-value{% if _scheduler_running %} status-running{% else %} status-stopped{% endif %}">
+            {{ '✓ Active' if _scheduler_running else '✗ Inactive' }}
+          </div>
+        </div>
+        <div class="status-item">
+          <div class="status-label">Last Execution</div>
+          <div class="status-value">{{ last_run or 'Never' }}</div>
+        </div>
+        <div class="status-item">
+          <div class="status-label">Check Interval</div>
+          <div class="status-value">30 minutes</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Recent Trades -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="card-title">Recent Trades (Last 5)</h2>
+      </div>
+      {% if trades %}
+        <div style="overflow-x: auto;">
+          <table>
+            <thead>
+              <tr>
+                <th>Market</th>
+                <th>Amount</th>
+                <th>Profit/Loss</th>
+                <th>Timestamp</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for t in trades %}
+                <tr>
+                  <td><strong>{{ t.market_id }}</strong></td>
+                  <td>${{ "%.2f"|format(t.amount) if t.amount else 'N/A' }}</td>
+                  <td class="{% if t.profit_loss >= 0 %}profit{% else %}loss{% endif %}">
+                    {{ "$%.2f"|format(t.profit_loss) if t.profit_loss else 'N/A' }}
+                  </td>
+                  <td>{{ t.timestamp or 'N/A' }}</td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      {% else %}
+        <div class="empty-state">
+          <div class="empty-state-icon">📭</div>
+          <div class="empty-state-text">No recent trades</div>
+        </div>
+      {% endif %}
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="card-title">Controls</h2>
+      </div>
+      <div class="btn-group">
+        <a href="/run" class="btn btn-success">Run Now</a>
+        {% if _scheduler_running %}
+          <a href="/scheduler/stop" class="btn btn-danger">Stop Scheduler</a>
+        {% else %}
+          <a href="/scheduler/start" class="btn btn-info">Start Scheduler</a>
+        {% endif %}
+        <a href="/" class="btn btn-primary">Refresh</a>
+        <a href="/settings" class="btn btn-outline">Settings</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

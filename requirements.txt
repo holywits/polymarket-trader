@@ -1,0 +1,28 @@
+"""
+Project requirements - No external dependencies!
+This is a pure Python implementation with only standard library modules.
+"""
+
+# Standard library modules used:
+# - sqlite3: Database
+# - json: Data serialization
+# - datetime: Time handling
+# - random: Random number generation
+# - enum: Enumerations
+# - argparse: Command line arguments
+# - pathlib: Path handling
+# - logging: Logging
+# - contextlib: Context managers logging
+# - uuid: ID generation
+# - hashlib: Hashing
+# - statistics: Statistical calculations
+# - itertools: Iteration tools
+# - dataclasses: Data class definitions
+# - typing: Type hints
+#
+# Optional web UI dependencies
+# - flask: Lightweight web framework
+
+# Installation: Use pip to install Flask if you need the web interface
+# pip install flask
+# Otherwise no dependencies; run directly with Python 3.8+

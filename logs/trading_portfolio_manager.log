@@ -1,0 +1,147 @@
+2026-03-03 15:06:55 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 15:06:55 - trading.portfolio_manager - INFO - Position opened: test_market_yes, Size: 100, Price: $0.5, Commission: $0.10
+2026-03-03 15:06:55 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 15:07:38 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 15:07:38 - trading.portfolio_manager - INFO - ============================================================
+2026-03-03 15:07:38 - trading.portfolio_manager - INFO - PORTFOLIO SUMMARY
+2026-03-03 15:07:38 - trading.portfolio_manager - INFO - ============================================================
+2026-03-03 15:07:38 - trading.portfolio_manager - INFO - Initial Capital:        $     100,000.00
+2026-03-03 15:07:38 - trading.portfolio_manager - INFO - Current Cash:            $    100,000.00
+2026-03-03 15:07:38 - trading.portfolio_manager - INFO - Positions Value:         $          0.00
+2026-03-03 15:07:38 - trading.portfolio_manager - INFO - Total Portfolio Value:   $    100,000.00
+2026-03-03 15:07:38 - trading.portfolio_manager - INFO - Unrealized PnL:          $          0.00
+2026-03-03 15:07:38 - trading.portfolio_manager - INFO - Return %:                           0.00%
+2026-03-03 15:07:38 - trading.portfolio_manager - INFO - Leverage:                           0.00x
+2026-03-03 15:07:38 - trading.portfolio_manager - INFO - Open Positions:                        0
+2026-03-03 15:07:38 - trading.portfolio_manager - INFO - Total Trades:                          0
+2026-03-03 15:07:38 - trading.portfolio_manager - INFO - ============================================================
+2026-03-03 15:12:16 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 15:17:17 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 15:17:17 - trading.portfolio_manager - INFO - Position opened: test_market_yes, Size: 100, Price: $0.5, Commission: $0.10
+2026-03-03 15:17:17 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 15:17:53 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Position opened: market_1_yes, Size: 100, Price: $0.45, Commission: $0.09
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Position opened: market_2_no, Size: 150, Price: $0.35, Commission: $0.10
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - ============================================================
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - PORTFOLIO SUMMARY
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - ============================================================
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Initial Capital:        $     100,000.00
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Current Cash:            $     99,902.31
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Positions Value:         $        109.00
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Total Portfolio Value:   $    100,011.31
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Unrealized PnL:          $         11.50
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Return %:                           0.01%
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Leverage:                           0.00x
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Open Positions:                        2
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Total Trades:                          0
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - ============================================================
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $50,000.00
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - ============================================================
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - PORTFOLIO SUMMARY
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - ============================================================
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Initial Capital:        $      50,000.00
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Current Cash:            $     50,000.00
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Positions Value:         $          0.00
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Total Portfolio Value:   $     50,000.00
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Unrealized PnL:          $          0.00
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Return %:                           0.00%
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Leverage:                           0.00x
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Open Positions:                        0
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - Total Trades:                          0
+2026-03-03 15:18:08 - trading.portfolio_manager - INFO - ============================================================
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Position opened: market_1_yes, Size: 100, Price: $0.45, Commission: $0.09
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Position opened: market_2_no, Size: 150, Price: $0.35, Commission: $0.10
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - ============================================================
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - PORTFOLIO SUMMARY
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - ============================================================
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Initial Capital:        $     100,000.00
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Current Cash:            $     99,902.31
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Positions Value:         $        109.00
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Total Portfolio Value:   $    100,011.31
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Unrealized PnL:          $         11.50
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Return %:                           0.01%
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Leverage:                           0.00x
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Open Positions:                        2
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Total Trades:                          0
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - ============================================================
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $50,000.00
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - ============================================================
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - PORTFOLIO SUMMARY
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - ============================================================
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Initial Capital:        $      50,000.00
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Current Cash:            $     50,000.00
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Positions Value:         $          0.00
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Total Portfolio Value:   $     50,000.00
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Unrealized PnL:          $          0.00
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Return %:                           0.00%
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Leverage:                           0.00x
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Open Positions:                        0
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - Total Trades:                          0
+2026-03-03 16:10:10 - trading.portfolio_manager - INFO - ============================================================
+2026-03-03 16:15:11 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:16:11 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:18:10 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:18:10 - trading.portfolio_manager - INFO - Position opened: test_market_yes, Size: 100, Price: $0.5, Commission: $0.10
+2026-03-03 16:18:10 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:18:10 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:18:30 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:18:30 - trading.portfolio_manager - INFO - Position opened: test_market_yes, Size: 100, Price: $0.5, Commission: $0.10
+2026-03-03 16:18:30 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:18:31 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:18:46 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:18:46 - trading.portfolio_manager - INFO - Position opened: test_market_yes, Size: 100, Price: $0.5, Commission: $0.10
+2026-03-03 16:18:46 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:18:46 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:19:44 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:19:44 - trading.portfolio_manager - INFO - Position opened: test_market_yes, Size: 100, Price: $0.5, Commission: $0.10
+2026-03-03 16:19:44 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:19:44 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:21:13 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:21:13 - trading.portfolio_manager - INFO - Position opened: test_market_yes, Size: 100, Price: $0.5, Commission: $0.10
+2026-03-03 16:21:13 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:21:13 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:21:34 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:21:34 - trading.portfolio_manager - INFO - Position opened: test_market_yes, Size: 100, Price: $0.5, Commission: $0.10
+2026-03-03 16:21:34 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:21:35 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:23:23 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:23:23 - trading.portfolio_manager - INFO - Position opened: test_market_yes, Size: 100, Price: $0.5, Commission: $0.10
+2026-03-03 16:23:23 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:23:23 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:26:23 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:26:23 - trading.portfolio_manager - INFO - Position opened: test_market_yes, Size: 100, Price: $0.5, Commission: $0.10
+2026-03-03 16:26:23 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:26:23 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:26:55 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:30:02 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:36:45 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:37:28 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:39:08 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:39:21 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:41:23 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:44:57 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:46:39 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:48:26 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:52:50 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:53:54 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:54:31 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 16:59:16 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 17:01:45 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 17:23:28 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 17:26:09 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 17:49:24 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 17:49:57 - trading.portfolio_manager - INFO - Position opened: market_b8943252-c75d-42fc-9a90-6de6b8c04ce8_yes, Size: 11610.04992011741, Price: $0.3186894135217106, Commission: $7.40
+2026-03-03 17:52:13 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 17:53:05 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 17:53:36 - trading.portfolio_manager - INFO - Position opened: market_c3489860-aacc-44b9-bb42-30662716c3f0_yes, Size: 10313.937278618003, Price: $0.35873788060264167, Commission: $7.40
+2026-03-03 17:56:23 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 18:00:59 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00
+2026-03-03 18:01:58 - trading.portfolio_manager - INFO - Portfolio initialized with capital: $100,000.00

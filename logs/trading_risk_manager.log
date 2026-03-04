@@ -1,0 +1,54 @@
+2026-03-03 15:07:38 - trading.risk_manager - INFO - ============================================================
+2026-03-03 15:07:38 - trading.risk_manager - INFO - RISK MANAGEMENT SUMMARY
+2026-03-03 15:07:38 - trading.risk_manager - INFO - ============================================================
+2026-03-03 15:07:38 - trading.risk_manager - INFO - Current Portfolio Value:  $    100,000.00
+2026-03-03 15:07:38 - trading.risk_manager - INFO - Peak Portfolio Value:     $    100,000.00
+2026-03-03 15:07:38 - trading.risk_manager - INFO - Daily Loss:               $          0.00
+2026-03-03 15:07:38 - trading.risk_manager - INFO - Daily Loss %:                        0.00% / 5%
+2026-03-03 15:07:38 - trading.risk_manager - INFO - Drawdown %:                          0.00% / 10%
+2026-03-03 15:07:38 - trading.risk_manager - INFO - Stop Loss Triggered:                      False
+2026-03-03 15:07:38 - trading.risk_manager - INFO - ============================================================
+2026-03-03 15:18:08 - trading.risk_manager - WARNING - Stop loss triggered: 5.00%
+2026-03-03 15:18:08 - trading.risk_manager - WARNING - Stop loss triggered: 5.00%
+2026-03-03 15:18:08 - trading.risk_manager - INFO - ============================================================
+2026-03-03 15:18:08 - trading.risk_manager - INFO - RISK MANAGEMENT SUMMARY
+2026-03-03 15:18:08 - trading.risk_manager - INFO - ============================================================
+2026-03-03 15:18:08 - trading.risk_manager - INFO - Current Portfolio Value:  $     95,000.00
+2026-03-03 15:18:08 - trading.risk_manager - INFO - Peak Portfolio Value:     $    100,000.00
+2026-03-03 15:18:08 - trading.risk_manager - INFO - Daily Loss:               $      5,000.00
+2026-03-03 15:18:08 - trading.risk_manager - INFO - Daily Loss %:                        5.00% / 5%
+2026-03-03 15:18:08 - trading.risk_manager - INFO - Drawdown %:                          5.00% / 10%
+2026-03-03 15:18:08 - trading.risk_manager - INFO - Stop Loss Triggered:                       True
+2026-03-03 15:18:08 - trading.risk_manager - INFO - ============================================================
+2026-03-03 15:18:08 - trading.risk_manager - INFO - ============================================================
+2026-03-03 15:18:08 - trading.risk_manager - INFO - RISK MANAGEMENT SUMMARY
+2026-03-03 15:18:08 - trading.risk_manager - INFO - ============================================================
+2026-03-03 15:18:08 - trading.risk_manager - INFO - Current Portfolio Value:  $     50,000.00
+2026-03-03 15:18:08 - trading.risk_manager - INFO - Peak Portfolio Value:     $     50,000.00
+2026-03-03 15:18:08 - trading.risk_manager - INFO - Daily Loss:               $          0.00
+2026-03-03 15:18:08 - trading.risk_manager - INFO - Daily Loss %:                        0.00% / 5%
+2026-03-03 15:18:08 - trading.risk_manager - INFO - Drawdown %:                          0.00% / 10%
+2026-03-03 15:18:08 - trading.risk_manager - INFO - Stop Loss Triggered:                      False
+2026-03-03 15:18:08 - trading.risk_manager - INFO - ============================================================
+2026-03-03 16:10:10 - trading.risk_manager - WARNING - Stop loss triggered: 5.00%
+2026-03-03 16:10:10 - trading.risk_manager - WARNING - Stop loss triggered: 5.00%
+2026-03-03 16:10:10 - trading.risk_manager - INFO - ============================================================
+2026-03-03 16:10:10 - trading.risk_manager - INFO - RISK MANAGEMENT SUMMARY
+2026-03-03 16:10:10 - trading.risk_manager - INFO - ============================================================
+2026-03-03 16:10:10 - trading.risk_manager - INFO - Current Portfolio Value:  $     95,000.00
+2026-03-03 16:10:10 - trading.risk_manager - INFO - Peak Portfolio Value:     $    100,000.00
+2026-03-03 16:10:10 - trading.risk_manager - INFO - Daily Loss:               $      5,000.00
+2026-03-03 16:10:10 - trading.risk_manager - INFO - Daily Loss %:                        5.00% / 5%
+2026-03-03 16:10:10 - trading.risk_manager - INFO - Drawdown %:                          5.00% / 10%
+2026-03-03 16:10:10 - trading.risk_manager - INFO - Stop Loss Triggered:                       True
+2026-03-03 16:10:10 - trading.risk_manager - INFO - ============================================================
+2026-03-03 16:10:10 - trading.risk_manager - INFO - ============================================================
+2026-03-03 16:10:10 - trading.risk_manager - INFO - RISK MANAGEMENT SUMMARY
+2026-03-03 16:10:10 - trading.risk_manager - INFO - ============================================================
+2026-03-03 16:10:10 - trading.risk_manager - INFO - Current Portfolio Value:  $     50,000.00
+2026-03-03 16:10:10 - trading.risk_manager - INFO - Peak Portfolio Value:     $     50,000.00
+2026-03-03 16:10:10 - trading.risk_manager - INFO - Daily Loss:               $          0.00
+2026-03-03 16:10:10 - trading.risk_manager - INFO - Daily Loss %:                        0.00% / 5%
+2026-03-03 16:10:10 - trading.risk_manager - INFO - Drawdown %:                          0.00% / 10%
+2026-03-03 16:10:10 - trading.risk_manager - INFO - Stop Loss Triggered:                      False
+2026-03-03 16:10:10 - trading.risk_manager - INFO - ============================================================

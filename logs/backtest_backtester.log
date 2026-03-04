@@ -1,0 +1,116 @@
+2026-03-03 15:06:55 - backtest.backtester - INFO - Backtester initialized
+2026-03-03 15:06:55 - backtest.backtester - INFO - Running copy trading backtest (top 5 users)
+2026-03-03 15:06:55 - backtest.backtester - INFO - Copy trading backtest completed. Final value: $579,191.84
+2026-03-03 15:17:17 - backtest.backtester - INFO - Backtester initialized
+2026-03-03 15:17:17 - backtest.backtester - INFO - Running copy trading backtest (top 5 users)
+2026-03-03 15:17:17 - backtest.backtester - INFO - Copy trading backtest completed. Final value: $692,551.96
+2026-03-03 15:18:08 - backtest.backtester - INFO - Backtester initialized
+2026-03-03 15:18:08 - backtest.backtester - INFO - Running copy trading backtest (top 10 users)
+2026-03-03 15:18:08 - backtest.backtester - INFO - Copy trading backtest completed. Final value: $1,640,537.56
+2026-03-03 15:18:08 - backtest.backtester - INFO - ======================================================================
+2026-03-03 15:18:08 - backtest.backtester - INFO - BACKTEST RESULTS
+2026-03-03 15:18:08 - backtest.backtester - INFO - ======================================================================
+2026-03-03 15:18:08 - backtest.backtester - INFO - Initial Capital:        $       100,000.00
+2026-03-03 15:18:08 - backtest.backtester - INFO - Final Capital:          $     1,640,537.56
+2026-03-03 15:18:08 - backtest.backtester - INFO - Total Return:           $     1,540,537.56
+2026-03-03 15:18:08 - backtest.backtester - INFO - Return %:                          1540.54%
+2026-03-03 15:18:08 - backtest.backtester - INFO - ======================================================================
+2026-03-03 15:18:08 - backtest.backtester - INFO - Trades Executed:                       422
+2026-03-03 15:18:08 - backtest.backtester - INFO - Winning Trades:                        282
+2026-03-03 15:18:08 - backtest.backtester - INFO - Losing Trades:                         140
+2026-03-03 15:18:08 - backtest.backtester - INFO - Win Rate:                          66.82%
+2026-03-03 15:18:08 - backtest.backtester - INFO - Avg Win:               $           167.20
+2026-03-03 15:18:08 - backtest.backtester - INFO - Avg Loss:              $           -68.46
+2026-03-03 15:18:08 - backtest.backtester - INFO - Profit Factor:                        2.44
+2026-03-03 15:18:08 - backtest.backtester - INFO - ======================================================================
+2026-03-03 15:18:08 - backtest.backtester - INFO - Sharpe Ratio:                        22.20
+2026-03-03 15:18:08 - backtest.backtester - INFO - Max Drawdown:                       0.01%
+2026-03-03 15:18:08 - backtest.backtester - INFO - ======================================================================
+2026-03-03 15:18:08 - backtest.backtester - INFO - Running market momentum backtest
+2026-03-03 15:18:08 - backtest.backtester - INFO - Market momentum backtest completed. Final value: $104,202.57
+2026-03-03 15:18:08 - backtest.backtester - INFO - ======================================================================
+2026-03-03 15:18:08 - backtest.backtester - INFO - BACKTEST RESULTS
+2026-03-03 15:18:08 - backtest.backtester - INFO - ======================================================================
+2026-03-03 15:18:08 - backtest.backtester - INFO - Initial Capital:        $       100,000.00
+2026-03-03 15:18:08 - backtest.backtester - INFO - Final Capital:          $       104,202.57
+2026-03-03 15:18:08 - backtest.backtester - INFO - Total Return:           $         4,202.57
+2026-03-03 15:18:08 - backtest.backtester - INFO - Return %:                             4.20%
+2026-03-03 15:18:08 - backtest.backtester - INFO - ======================================================================
+2026-03-03 15:18:08 - backtest.backtester - INFO - Trades Executed:                         7
+2026-03-03 15:18:08 - backtest.backtester - INFO - Winning Trades:                          7
+2026-03-03 15:18:08 - backtest.backtester - INFO - Losing Trades:                           0
+2026-03-03 15:18:08 - backtest.backtester - INFO - Win Rate:                         100.00%
+2026-03-03 15:18:08 - backtest.backtester - INFO - Avg Win:               $           604.44
+2026-03-03 15:18:08 - backtest.backtester - INFO - Avg Loss:              $             0.00
+2026-03-03 15:18:08 - backtest.backtester - INFO - Profit Factor:                        0.00
+2026-03-03 15:18:08 - backtest.backtester - INFO - ======================================================================
+2026-03-03 15:18:08 - backtest.backtester - INFO - Sharpe Ratio:                        12.40
+2026-03-03 15:18:08 - backtest.backtester - INFO - Max Drawdown:                       0.00%
+2026-03-03 15:18:08 - backtest.backtester - INFO - ======================================================================
+2026-03-03 16:10:10 - backtest.backtester - INFO - Backtester initialized
+2026-03-03 16:10:10 - backtest.backtester - INFO - Running copy trading backtest (top 10 users)
+2026-03-03 16:10:10 - backtest.backtester - INFO - Copy trading backtest completed. Final value: $1,385,782.52
+2026-03-03 16:10:10 - backtest.backtester - INFO - ======================================================================
+2026-03-03 16:10:10 - backtest.backtester - INFO - BACKTEST RESULTS
+2026-03-03 16:10:10 - backtest.backtester - INFO - ======================================================================
+2026-03-03 16:10:10 - backtest.backtester - INFO - Initial Capital:        $       100,000.00
+2026-03-03 16:10:10 - backtest.backtester - INFO - Final Capital:          $     1,385,782.52
+2026-03-03 16:10:10 - backtest.backtester - INFO - Total Return:           $     1,285,782.52
+2026-03-03 16:10:10 - backtest.backtester - INFO - Return %:                          1285.78%
+2026-03-03 16:10:10 - backtest.backtester - INFO - ======================================================================
+2026-03-03 16:10:10 - backtest.backtester - INFO - Trades Executed:                       402
+2026-03-03 16:10:10 - backtest.backtester - INFO - Winning Trades:                        265
+2026-03-03 16:10:10 - backtest.backtester - INFO - Losing Trades:                         137
+2026-03-03 16:10:10 - backtest.backtester - INFO - Win Rate:                          65.92%
+2026-03-03 16:10:10 - backtest.backtester - INFO - Avg Win:               $           148.02
+2026-03-03 16:10:10 - backtest.backtester - INFO - Avg Loss:              $           -62.79
+2026-03-03 16:10:10 - backtest.backtester - INFO - Profit Factor:                        2.36
+2026-03-03 16:10:10 - backtest.backtester - INFO - ======================================================================
+2026-03-03 16:10:10 - backtest.backtester - INFO - Sharpe Ratio:                        21.75
+2026-03-03 16:10:10 - backtest.backtester - INFO - Max Drawdown:                       0.01%
+2026-03-03 16:10:10 - backtest.backtester - INFO - ======================================================================
+2026-03-03 16:10:10 - backtest.backtester - INFO - Running market momentum backtest
+2026-03-03 16:10:10 - backtest.backtester - INFO - Market momentum backtest completed. Final value: $104,586.73
+2026-03-03 16:10:10 - backtest.backtester - INFO - ======================================================================
+2026-03-03 16:10:10 - backtest.backtester - INFO - BACKTEST RESULTS
+2026-03-03 16:10:10 - backtest.backtester - INFO - ======================================================================
+2026-03-03 16:10:10 - backtest.backtester - INFO - Initial Capital:        $       100,000.00
+2026-03-03 16:10:10 - backtest.backtester - INFO - Final Capital:          $       104,586.73
+2026-03-03 16:10:10 - backtest.backtester - INFO - Total Return:           $         4,586.73
+2026-03-03 16:10:10 - backtest.backtester - INFO - Return %:                             4.59%
+2026-03-03 16:10:10 - backtest.backtester - INFO - ======================================================================
+2026-03-03 16:10:10 - backtest.backtester - INFO - Trades Executed:                         9
+2026-03-03 16:10:10 - backtest.backtester - INFO - Winning Trades:                          9
+2026-03-03 16:10:10 - backtest.backtester - INFO - Losing Trades:                           0
+2026-03-03 16:10:10 - backtest.backtester - INFO - Win Rate:                         100.00%
+2026-03-03 16:10:10 - backtest.backtester - INFO - Avg Win:               $           513.72
+2026-03-03 16:10:10 - backtest.backtester - INFO - Avg Loss:              $             0.00
+2026-03-03 16:10:10 - backtest.backtester - INFO - Profit Factor:                        0.00
+2026-03-03 16:10:10 - backtest.backtester - INFO - ======================================================================
+2026-03-03 16:10:10 - backtest.backtester - INFO - Sharpe Ratio:                        16.35
+2026-03-03 16:10:10 - backtest.backtester - INFO - Max Drawdown:                       0.00%
+2026-03-03 16:10:10 - backtest.backtester - INFO - ======================================================================
+2026-03-03 16:18:10 - backtest.backtester - INFO - Backtester initialized
+2026-03-03 16:18:10 - backtest.backtester - INFO - Running copy trading backtest (top 5 users)
+2026-03-03 16:18:10 - backtest.backtester - INFO - Copy trading backtest completed. Final value: $584,820.10
+2026-03-03 16:18:30 - backtest.backtester - INFO - Backtester initialized
+2026-03-03 16:18:30 - backtest.backtester - INFO - Running copy trading backtest (top 5 users)
+2026-03-03 16:18:30 - backtest.backtester - INFO - Copy trading backtest completed. Final value: $465,132.41
+2026-03-03 16:18:46 - backtest.backtester - INFO - Backtester initialized
+2026-03-03 16:18:46 - backtest.backtester - INFO - Running copy trading backtest (top 5 users)
+2026-03-03 16:18:46 - backtest.backtester - INFO - Copy trading backtest completed. Final value: $573,193.42
+2026-03-03 16:19:44 - backtest.backtester - INFO - Backtester initialized
+2026-03-03 16:19:44 - backtest.backtester - INFO - Running copy trading backtest (top 5 users)
+2026-03-03 16:19:44 - backtest.backtester - INFO - Copy trading backtest completed. Final value: $540,049.09
+2026-03-03 16:21:13 - backtest.backtester - INFO - Backtester initialized
+2026-03-03 16:21:13 - backtest.backtester - INFO - Running copy trading backtest (top 5 users)
+2026-03-03 16:21:13 - backtest.backtester - INFO - Copy trading backtest completed. Final value: $602,516.99
+2026-03-03 16:21:34 - backtest.backtester - INFO - Backtester initialized
+2026-03-03 16:21:34 - backtest.backtester - INFO - Running copy trading backtest (top 5 users)
+2026-03-03 16:21:34 - backtest.backtester - INFO - Copy trading backtest completed. Final value: $508,750.07
+2026-03-03 16:23:23 - backtest.backtester - INFO - Backtester initialized
+2026-03-03 16:23:23 - backtest.backtester - INFO - Running copy trading backtest (top 5 users)
+2026-03-03 16:23:23 - backtest.backtester - INFO - Copy trading backtest completed. Final value: $545,482.42
+2026-03-03 16:26:23 - backtest.backtester - INFO - Backtester initialized
+2026-03-03 16:26:23 - backtest.backtester - INFO - Running copy trading backtest (top 5 users)
+2026-03-03 16:26:23 - backtest.backtester - INFO - Copy trading backtest completed. Final value: $561,932.74

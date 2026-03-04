@@ -1,0 +1,540 @@
+2026-03-03 15:07:38 - __main__ - INFO - Polymarket Trading System initialized with $100,000.00
+2026-03-03 15:07:38 - __main__ - INFO - 
+================================================================================
+2026-03-03 15:07:38 - __main__ - INFO - SYSTEM STATUS
+2026-03-03 15:07:38 - __main__ - INFO - ================================================================================
+
+2026-03-03 15:07:38 - __main__ - INFO - API Data:
+2026-03-03 15:07:38 - __main__ - INFO -   Users: 10
+2026-03-03 15:07:38 - __main__ - INFO -   Markets: 15
+2026-03-03 15:07:38 - __main__ - INFO -   Trades: 500
+
+2026-03-03 15:07:38 - __main__ - INFO - 
+✓ System completed successfully
+2026-03-03 15:17:53 - __main__ - INFO - Polymarket Trading System initialized with $100,000.00
+2026-03-03 15:17:53 - __main__ - INFO - 
+================================================================================
+2026-03-03 15:17:53 - __main__ - INFO - TOP TRADERS ANALYSIS
+2026-03-03 15:17:53 - __main__ - INFO - ================================================================================
+2026-03-03 15:17:53 - __main__ - INFO - 
+Found 8 top traders (min_win_rate=55%)
+
+2026-03-03 15:17:53 - __main__ - INFO - 1. User_J (crypto)
+2026-03-03 15:17:53 - __main__ - INFO -    Win Rate: 75.00%
+2026-03-03 15:17:53 - __main__ - INFO -    Trades: 42
+2026-03-03 15:17:53 - __main__ - INFO -    Profit/Loss: $3,303.35
+2026-03-03 15:17:53 - __main__ - INFO -    Expectancy: $73.66
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO - 2. User_E (crypto)
+2026-03-03 15:17:53 - __main__ - INFO -    Win Rate: 70.00%
+2026-03-03 15:17:53 - __main__ - INFO -    Trades: 51
+2026-03-03 15:17:53 - __main__ - INFO -    Profit/Loss: $4,676.75
+2026-03-03 15:17:53 - __main__ - INFO -    Expectancy: $92.26
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO - 3. User_G (politics)
+2026-03-03 15:17:53 - __main__ - INFO -    Win Rate: 68.00%
+2026-03-03 15:17:53 - __main__ - INFO -    Trades: 50
+2026-03-03 15:17:53 - __main__ - INFO -    Profit/Loss: $1,372.21
+2026-03-03 15:17:53 - __main__ - INFO -    Expectancy: $46.62
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO - 4. User_A (politics)
+2026-03-03 15:17:53 - __main__ - INFO -    Win Rate: 65.00%
+2026-03-03 15:17:53 - __main__ - INFO -    Trades: 47
+2026-03-03 15:17:53 - __main__ - INFO -    Profit/Loss: $1,727.59
+2026-03-03 15:17:53 - __main__ - INFO -    Expectancy: $98.62
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO - 5. User_C (sports)
+2026-03-03 15:17:53 - __main__ - INFO -    Win Rate: 62.00%
+2026-03-03 15:17:53 - __main__ - INFO -    Trades: 47
+2026-03-03 15:17:53 - __main__ - INFO -    Profit/Loss: $4,772.56
+2026-03-03 15:17:53 - __main__ - INFO -    Expectancy: $62.50
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO - 6. User_I (entertainment)
+2026-03-03 15:17:53 - __main__ - INFO -    Win Rate: 61.00%
+2026-03-03 15:17:53 - __main__ - INFO -    Trades: 46
+2026-03-03 15:17:53 - __main__ - INFO -    Profit/Loss: $4,960.95
+2026-03-03 15:17:53 - __main__ - INFO -    Expectancy: $86.41
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO - 7. User_B (crypto)
+2026-03-03 15:17:53 - __main__ - INFO -    Win Rate: 58.00%
+2026-03-03 15:17:53 - __main__ - INFO -    Trades: 44
+2026-03-03 15:17:53 - __main__ - INFO -    Profit/Loss: $2,215.19
+2026-03-03 15:17:53 - __main__ - INFO -    Expectancy: $43.08
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO - 8. User_D (economics)
+2026-03-03 15:17:53 - __main__ - INFO -    Win Rate: 55.00%
+2026-03-03 15:17:53 - __main__ - INFO -    Trades: 59
+2026-03-03 15:17:53 - __main__ - INFO -    Profit/Loss: $2,038.56
+2026-03-03 15:17:53 - __main__ - INFO -    Expectancy: $84.31
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO - 
+================================================================================
+2026-03-03 15:17:53 - __main__ - INFO - MARKET OPPORTUNITY ANALYSIS
+2026-03-03 15:17:53 - __main__ - INFO - ================================================================================
+
+2026-03-03 15:17:53 - __main__ - INFO - Total active markets: 15
+
+2026-03-03 15:17:53 - __main__ - INFO - POLITICS - 3 markets
+2026-03-03 15:17:53 - __main__ - INFO -   • Will BTC reach $60k by end of year?
+2026-03-03 15:17:53 - __main__ - INFO -     Volume: $62,069.64
+2026-03-03 15:17:53 - __main__ - INFO -     Probability YES: 38.7%
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO -   • Will US GDP grow above 3% in Q2?
+2026-03-03 15:17:53 - __main__ - INFO -     Volume: $4,097.20
+2026-03-03 15:17:53 - __main__ - INFO -     Probability YES: 58.5%
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO -   • Will Tesla stock close above $300?
+2026-03-03 15:17:53 - __main__ - INFO -     Volume: $86,222.12
+2026-03-03 15:17:53 - __main__ - INFO -     Probability YES: 48.4%
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO - SPORTS - 2 markets
+2026-03-03 15:17:53 - __main__ - INFO -   • Will ETH outperform BTC in 2024?
+2026-03-03 15:17:53 - __main__ - INFO -     Volume: $87,576.76
+2026-03-03 15:17:53 - __main__ - INFO -     Probability YES: 31.6%
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO -   • Will quantum computers break current encryption?
+2026-03-03 15:17:53 - __main__ - INFO -     Volume: $33,039.70
+2026-03-03 15:17:53 - __main__ - INFO -     Probability YES: 62.1%
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO - CRYPTO - 1 markets
+2026-03-03 15:17:53 - __main__ - INFO -   • Will climate target 1.5C be met?
+2026-03-03 15:17:53 - __main__ - INFO -     Volume: $35,600.79
+2026-03-03 15:17:53 - __main__ - INFO -     Probability YES: 43.9%
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO - ECONOMICS - 2 markets
+2026-03-03 15:17:53 - __main__ - INFO -   • Will Apple stock hit $200?
+2026-03-03 15:17:53 - __main__ - INFO -     Volume: $4,924.76
+2026-03-03 15:17:53 - __main__ - INFO -     Probability YES: 38.7%
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO -   • Will Elon Musk become world's first trillionaire?
+2026-03-03 15:17:53 - __main__ - INFO -     Volume: $5,671.02
+2026-03-03 15:17:53 - __main__ - INFO -     Probability YES: 43.6%
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO - SCIENCE - 1 markets
+2026-03-03 15:17:53 - __main__ - INFO -   • Will US unemployment stay below 4%?
+2026-03-03 15:17:53 - __main__ - INFO -     Volume: $84,054.30
+2026-03-03 15:17:53 - __main__ - INFO -     Probability YES: 34.3%
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO - ENTERTAINMENT - 4 markets
+2026-03-03 15:17:53 - __main__ - INFO -   • Will crypto market cap exceed $5T?
+2026-03-03 15:17:53 - __main__ - INFO -     Volume: $26,158.98
+2026-03-03 15:17:53 - __main__ - INFO -     Probability YES: 54.6%
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO -   • Will Fed raise rates in next FOMC?
+2026-03-03 15:17:53 - __main__ - INFO -     Volume: $78,690.13
+2026-03-03 15:17:53 - __main__ - INFO -     Probability YES: 30.4%
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO -   • Will AI cause mass unemployment by 2030?
+2026-03-03 15:17:53 - __main__ - INFO -     Volume: $97,939.16
+2026-03-03 15:17:53 - __main__ - INFO -     Probability YES: 55.4%
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO - OTHER - 2 markets
+2026-03-03 15:17:53 - __main__ - INFO -   • Will Trump win 2024 election?
+2026-03-03 15:17:53 - __main__ - INFO -     Volume: $33,017.23
+2026-03-03 15:17:53 - __main__ - INFO -     Probability YES: 52.1%
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO -   • Will SpaceX reach Mars in 2025?
+2026-03-03 15:17:53 - __main__ - INFO -     Volume: $25,661.03
+2026-03-03 15:17:53 - __main__ - INFO -     Probability YES: 63.9%
+2026-03-03 15:17:53 - __main__ - INFO - 
+2026-03-03 15:17:53 - __main__ - INFO - 
+================================================================================
+2026-03-03 15:17:53 - __main__ - INFO - TRADING SIGNALS
+2026-03-03 15:17:53 - __main__ - INFO - ================================================================================
+
+2026-03-03 15:17:53 - __main__ - INFO - Generated 5 total signals, 0 strong signals
+
+2026-03-03 15:17:53 - __main__ - INFO - 
+✓ System completed successfully
+2026-03-03 15:18:08 - __main__ - INFO - 
+================================================================================
+2026-03-03 15:18:08 - __main__ - INFO - POLYMARKET TRADING SYSTEM - EXAMPLES
+2026-03-03 15:18:08 - __main__ - INFO - ================================================================================
+2026-03-03 15:18:08 - __main__ - INFO - 
+================================================================================
+2026-03-03 15:18:08 - __main__ - INFO - EXAMPLE 1: Find Top Users by Category
+2026-03-03 15:18:08 - __main__ - INFO - ================================================================================
+2026-03-03 15:18:08 - __main__ - INFO - 
+Top 10 Users (Overall):
+2026-03-03 15:18:08 - __main__ - INFO -   • User_J: 75.00% win rate, $1,717 P&L
+2026-03-03 15:18:08 - __main__ - INFO -   • User_E: 70.00% win rate, $2,009 P&L
+2026-03-03 15:18:08 - __main__ - INFO -   • User_G: 68.00% win rate, $1,709 P&L
+2026-03-03 15:18:08 - __main__ - INFO -   • User_A: 65.00% win rate, $1,319 P&L
+2026-03-03 15:18:08 - __main__ - INFO -   • User_C: 62.00% win rate, $3,109 P&L
+2026-03-03 15:18:08 - __main__ - INFO - 
+Top Crypto Traders:
+2026-03-03 15:18:08 - __main__ - INFO -   • User_J: 75.00% win rate
+2026-03-03 15:18:08 - __main__ - INFO -   • User_E: 70.00% win rate
+2026-03-03 15:18:08 - __main__ - INFO -   • User_B: 58.00% win rate
+2026-03-03 15:18:08 - __main__ - INFO - 
+2026-03-03 15:18:08 - __main__ - INFO - 
+================================================================================
+2026-03-03 15:18:08 - __main__ - INFO - EXAMPLE 2: Copy Trading Analysis
+2026-03-03 15:18:08 - __main__ - INFO - ================================================================================
+2026-03-03 15:18:08 - __main__ - INFO - 
+Top 5 users to copy:
+2026-03-03 15:18:08 - __main__ - INFO - 1. User_J (crypto)
+2026-03-03 15:18:08 - __main__ - INFO -    Win Rate: 75.00%
+2026-03-03 15:18:08 - __main__ - INFO -    Expectancy: $86.45 per trade
+2026-03-03 15:18:08 - __main__ - INFO -    Recent (30d): 70.69% win rate, $6,460 P&L
+2026-03-03 15:18:08 - __main__ - INFO - 2. User_E (crypto)
+2026-03-03 15:18:08 - __main__ - INFO -    Win Rate: 70.00%
+2026-03-03 15:18:08 - __main__ - INFO -    Expectancy: $55.92 per trade
+2026-03-03 15:18:08 - __main__ - INFO -    Recent (30d): 74.47% win rate, $5,696 P&L
+2026-03-03 15:18:08 - __main__ - INFO - 3. User_G (politics)
+2026-03-03 15:18:08 - __main__ - INFO -    Win Rate: 68.00%
+2026-03-03 15:18:08 - __main__ - INFO -    Expectancy: $69.31 per trade
+2026-03-03 15:18:08 - __main__ - INFO -    Recent (30d): 73.91% win rate, $4,753 P&L
+2026-03-03 15:18:08 - __main__ - INFO - 4. User_A (politics)
+2026-03-03 15:18:08 - __main__ - INFO -    Win Rate: 65.00%
+2026-03-03 15:18:08 - __main__ - INFO -    Expectancy: $59.66 per trade
+2026-03-03 15:18:08 - __main__ - INFO -    Recent (30d): 65.45% win rate, $6,149 P&L
+2026-03-03 15:18:08 - __main__ - INFO - 5. User_C (sports)
+2026-03-03 15:18:08 - __main__ - INFO -    Win Rate: 62.00%
+2026-03-03 15:18:08 - __main__ - INFO -    Expectancy: $57.14 per trade
+2026-03-03 15:18:08 - __main__ - INFO -    Recent (30d): 71.19% win rate, $5,143 P&L
+2026-03-03 15:18:08 - __main__ - INFO - 
+2026-03-03 15:18:08 - __main__ - INFO - 
+================================================================================
+2026-03-03 15:18:08 - __main__ - INFO - EXAMPLE 3: Portfolio Management
+2026-03-03 15:18:08 - __main__ - INFO - ================================================================================
+2026-03-03 15:18:08 - __main__ - INFO - 
+Initial Portfolio: $100,000.00
+2026-03-03 15:18:08 - __main__ - INFO - 
+Opened 2 positions
+2026-03-03 15:18:08 - __main__ - INFO - Available Cash: $99,902.31
+2026-03-03 15:18:08 - __main__ - INFO - Positions Value: $97.50
+2026-03-03 15:18:08 - __main__ - INFO - 
+After price update:
+2026-03-03 15:18:08 - __main__ - INFO - Unrealized P&L: $11.50
+2026-03-03 15:18:08 - __main__ - INFO - Total Value: $100,011.31
+2026-03-03 15:18:08 - __main__ - INFO - 
+2026-03-03 15:18:08 - __main__ - INFO - 
+================================================================================
+2026-03-03 15:18:08 - __main__ - INFO - EXAMPLE 4: Risk Management
+2026-03-03 15:18:08 - __main__ - INFO - ================================================================================
+2026-03-03 15:18:08 - __main__ - INFO - 
+Portfolio after 5% loss:
+2026-03-03 15:18:08 - __main__ - INFO - Value: $95,000.00
+2026-03-03 15:18:08 - __main__ - INFO - Daily Loss %: 5.00%
+2026-03-03 15:18:08 - __main__ - INFO - 
+Risk Check:
+2026-03-03 15:18:08 - __main__ - INFO - Daily Loss Limit: 5% (triggered: False)
+2026-03-03 15:18:08 - __main__ - INFO - Drawdown Limit: 10% (triggered: False)
+2026-03-03 15:18:08 - __main__ - INFO - Stop Loss: 2% (triggered: True)
+2026-03-03 15:18:08 - __main__ - INFO - 
+2026-03-03 15:18:08 - __main__ - INFO - 
+================================================================================
+2026-03-03 15:18:08 - __main__ - INFO - EXAMPLE 5: Trading Signals
+2026-03-03 15:18:08 - __main__ - INFO - ================================================================================
+2026-03-03 15:18:08 - __main__ - INFO - 
+Total signals generated: 4
+2026-03-03 15:18:08 - __main__ - INFO - Strong signals: 0
+2026-03-03 15:18:08 - __main__ - INFO - 
+Top 5 signals:
+2026-03-03 15:18:08 - __main__ - INFO - 
+2026-03-03 15:18:08 - __main__ - INFO - 
+================================================================================
+2026-03-03 15:18:08 - __main__ - INFO - EXAMPLE 6: Backtesting
+2026-03-03 15:18:08 - __main__ - INFO - ================================================================================
+2026-03-03 15:18:08 - __main__ - INFO - 
+Backtest 1: Copy Trading Strategy
+2026-03-03 15:18:08 - __main__ - INFO - 
+Backtest 2: Market Momentum Strategy
+2026-03-03 15:18:08 - __main__ - INFO - 
+================================================================================
+2026-03-03 15:18:08 - __main__ - INFO - STRATEGY COMPARISON
+2026-03-03 15:18:08 - __main__ - INFO - ================================================================================
+2026-03-03 15:18:08 - __main__ - INFO - Copy Trading Return: 1540.54%
+2026-03-03 15:18:08 - __main__ - INFO - Momentum Return: 4.20%
+2026-03-03 15:18:08 - __main__ - INFO - 
+2026-03-03 15:18:08 - __main__ - INFO - 
+================================================================================
+2026-03-03 15:18:08 - __main__ - INFO - EXAMPLE 7: Trade Execution
+2026-03-03 15:18:08 - __main__ - INFO - ================================================================================
+2026-03-03 15:18:08 - __main__ - INFO - 
+Available signals: 0
+2026-03-03 15:18:08 - __main__ - INFO - Initial capital: $50,000.00
+
+2026-03-03 15:18:08 - __main__ - INFO - Executed 0 signals
+2026-03-03 15:18:08 - __main__ - INFO - 
+2026-03-03 16:10:10 - __main__ - INFO - 
+================================================================================
+2026-03-03 16:10:10 - __main__ - INFO - POLYMARKET TRADING SYSTEM - EXAMPLES
+2026-03-03 16:10:10 - __main__ - INFO - ================================================================================
+2026-03-03 16:10:10 - __main__ - INFO - 
+================================================================================
+2026-03-03 16:10:10 - __main__ - INFO - EXAMPLE 1: Find Top Users by Category
+2026-03-03 16:10:10 - __main__ - INFO - ================================================================================
+2026-03-03 16:10:10 - __main__ - INFO - 
+Top 10 Users (Overall):
+2026-03-03 16:10:10 - __main__ - INFO -   • User_J: 75.00% win rate, $2,716 P&L
+2026-03-03 16:10:10 - __main__ - INFO -   • User_E: 70.00% win rate, $1,331 P&L
+2026-03-03 16:10:10 - __main__ - INFO -   • User_G: 68.00% win rate, $4,859 P&L
+2026-03-03 16:10:10 - __main__ - INFO -   • User_A: 65.00% win rate, $4,672 P&L
+2026-03-03 16:10:10 - __main__ - INFO -   • User_C: 62.00% win rate, $1,564 P&L
+2026-03-03 16:10:10 - __main__ - INFO - 
+Top Crypto Traders:
+2026-03-03 16:10:10 - __main__ - INFO -   • User_J: 75.00% win rate
+2026-03-03 16:10:10 - __main__ - INFO -   • User_E: 70.00% win rate
+2026-03-03 16:10:10 - __main__ - INFO -   • User_B: 58.00% win rate
+2026-03-03 16:10:10 - __main__ - INFO - 
+2026-03-03 16:10:10 - __main__ - INFO - 
+================================================================================
+2026-03-03 16:10:10 - __main__ - INFO - EXAMPLE 2: Copy Trading Analysis
+2026-03-03 16:10:10 - __main__ - INFO - ================================================================================
+2026-03-03 16:10:10 - __main__ - INFO - 
+Top 5 users to copy:
+2026-03-03 16:10:10 - __main__ - INFO - 1. User_J (crypto)
+2026-03-03 16:10:10 - __main__ - INFO -    Win Rate: 75.00%
+2026-03-03 16:10:10 - __main__ - INFO -    Expectancy: $22.52 per trade
+2026-03-03 16:10:10 - __main__ - INFO -    Recent (30d): 70.00% win rate, $4,987 P&L
+2026-03-03 16:10:10 - __main__ - INFO - 2. User_E (crypto)
+2026-03-03 16:10:10 - __main__ - INFO -    Win Rate: 70.00%
+2026-03-03 16:10:10 - __main__ - INFO -    Expectancy: $31.69 per trade
+2026-03-03 16:10:10 - __main__ - INFO -    Recent (30d): 65.38% win rate, $3,824 P&L
+2026-03-03 16:10:10 - __main__ - INFO - 3. User_G (politics)
+2026-03-03 16:10:10 - __main__ - INFO -    Win Rate: 68.00%
+2026-03-03 16:10:10 - __main__ - INFO -    Expectancy: $53.49 per trade
+2026-03-03 16:10:10 - __main__ - INFO -    Recent (30d): 70.69% win rate, $5,541 P&L
+2026-03-03 16:10:10 - __main__ - INFO - 4. User_A (politics)
+2026-03-03 16:10:10 - __main__ - INFO -    Win Rate: 65.00%
+2026-03-03 16:10:10 - __main__ - INFO -    Expectancy: $22.56 per trade
+2026-03-03 16:10:10 - __main__ - INFO -    Recent (30d): 71.05% win rate, $3,184 P&L
+2026-03-03 16:10:10 - __main__ - INFO - 5. User_C (sports)
+2026-03-03 16:10:10 - __main__ - INFO -    Win Rate: 62.00%
+2026-03-03 16:10:10 - __main__ - INFO -    Expectancy: $35.15 per trade
+2026-03-03 16:10:10 - __main__ - INFO -    Recent (30d): 68.33% win rate, $3,572 P&L
+2026-03-03 16:10:10 - __main__ - INFO - 
+2026-03-03 16:10:10 - __main__ - INFO - 
+================================================================================
+2026-03-03 16:10:10 - __main__ - INFO - EXAMPLE 3: Portfolio Management
+2026-03-03 16:10:10 - __main__ - INFO - ================================================================================
+2026-03-03 16:10:10 - __main__ - INFO - 
+Initial Portfolio: $100,000.00
+2026-03-03 16:10:10 - __main__ - INFO - 
+Opened 2 positions
+2026-03-03 16:10:10 - __main__ - INFO - Available Cash: $99,902.31
+2026-03-03 16:10:10 - __main__ - INFO - Positions Value: $97.50
+2026-03-03 16:10:10 - __main__ - INFO - 
+After price update:
+2026-03-03 16:10:10 - __main__ - INFO - Unrealized P&L: $11.50
+2026-03-03 16:10:10 - __main__ - INFO - Total Value: $100,011.31
+2026-03-03 16:10:10 - __main__ - INFO - 
+2026-03-03 16:10:10 - __main__ - INFO - 
+================================================================================
+2026-03-03 16:10:10 - __main__ - INFO - EXAMPLE 4: Risk Management
+2026-03-03 16:10:10 - __main__ - INFO - ================================================================================
+2026-03-03 16:10:10 - __main__ - INFO - 
+Portfolio after 5% loss:
+2026-03-03 16:10:10 - __main__ - INFO - Value: $95,000.00
+2026-03-03 16:10:10 - __main__ - INFO - Daily Loss %: 5.00%
+2026-03-03 16:10:10 - __main__ - INFO - 
+Risk Check:
+2026-03-03 16:10:10 - __main__ - INFO - Daily Loss Limit: 5% (triggered: False)
+2026-03-03 16:10:10 - __main__ - INFO - Drawdown Limit: 10% (triggered: False)
+2026-03-03 16:10:10 - __main__ - INFO - Stop Loss: 2% (triggered: True)
+2026-03-03 16:10:10 - __main__ - INFO - 
+2026-03-03 16:10:10 - __main__ - INFO - 
+================================================================================
+2026-03-03 16:10:10 - __main__ - INFO - EXAMPLE 5: Trading Signals
+2026-03-03 16:10:10 - __main__ - INFO - ================================================================================
+2026-03-03 16:10:10 - __main__ - INFO - 
+Total signals generated: 6
+2026-03-03 16:10:10 - __main__ - INFO - Strong signals: 0
+2026-03-03 16:10:10 - __main__ - INFO - 
+Top 5 signals:
+2026-03-03 16:10:10 - __main__ - INFO - 
+2026-03-03 16:10:10 - __main__ - INFO - 
+================================================================================
+2026-03-03 16:10:10 - __main__ - INFO - EXAMPLE 6: Backtesting
+2026-03-03 16:10:10 - __main__ - INFO - ================================================================================
+2026-03-03 16:10:10 - __main__ - INFO - 
+Backtest 1: Copy Trading Strategy
+2026-03-03 16:10:10 - __main__ - INFO - 
+Backtest 2: Market Momentum Strategy
+2026-03-03 16:10:10 - __main__ - INFO - 
+================================================================================
+2026-03-03 16:10:10 - __main__ - INFO - STRATEGY COMPARISON
+2026-03-03 16:10:10 - __main__ - INFO - ================================================================================
+2026-03-03 16:10:10 - __main__ - INFO - Copy Trading Return: 1285.78%
+2026-03-03 16:10:10 - __main__ - INFO - Momentum Return: 4.59%
+2026-03-03 16:10:10 - __main__ - INFO - 
+2026-03-03 16:10:10 - __main__ - INFO - 
+================================================================================
+2026-03-03 16:10:10 - __main__ - INFO - EXAMPLE 7: Trade Execution
+2026-03-03 16:10:10 - __main__ - INFO - ================================================================================
+2026-03-03 16:10:10 - __main__ - INFO - 
+Available signals: 0
+2026-03-03 16:10:10 - __main__ - INFO - Initial capital: $50,000.00
+
+2026-03-03 16:10:10 - __main__ - INFO - Executed 0 signals
+2026-03-03 16:10:10 - __main__ - INFO - 
+2026-03-03 16:15:11 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 16:15:11 - __main__ - INFO - Scheduler started
+2026-03-03 16:16:11 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 16:16:11 - __main__ - INFO - Scheduler started
+2026-03-03 16:26:55 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 16:26:55 - __main__ - INFO - Scheduler started
+2026-03-03 16:30:02 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 16:30:02 - __main__ - INFO - Scheduler started
+2026-03-03 16:36:45 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 16:36:45 - __main__ - INFO - Scheduler started
+2026-03-03 16:37:28 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 16:37:28 - __main__ - INFO - Scheduler started
+2026-03-03 16:39:21 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 16:39:21 - __main__ - INFO - Scheduler started
+2026-03-03 16:41:23 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 16:41:23 - __main__ - INFO - Scheduler started
+2026-03-03 16:44:57 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 16:44:57 - __main__ - INFO - Scheduler started
+2026-03-03 16:45:11 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 16:46:39 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 16:46:39 - __main__ - INFO - Scheduler started
+2026-03-03 16:48:26 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 16:48:26 - __main__ - INFO - Scheduler started
+2026-03-03 16:52:50 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 16:52:50 - __main__ - INFO - Scheduler started
+2026-03-03 16:53:54 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 16:53:54 - __main__ - INFO - Scheduler started
+2026-03-03 16:54:31 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 16:54:31 - __main__ - INFO - Scheduler started
+2026-03-03 16:59:16 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 16:59:16 - __main__ - INFO - Scheduler started
+2026-03-03 17:00:02 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 17:01:45 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 17:01:45 - __main__ - INFO - Scheduler started
+2026-03-03 17:02:42 - __main__ - INFO - [dashboard] rendering dashboard.html from C:\Users\42097\VS_projects\polymarket_trader\web\templates
+2026-03-03 17:02:42 - __main__ - INFO - [dashboard] portfolio: {'initial_capital': 100000, 'current_cash': 100000, 'positions_value': 0, 'total_portfolio_value': 100000, 'total_unrealized_pnl': 0, 'total_return_percent': 0.0, 'leverage': 0.0, 'open_positions': 0, 'total_trades': 0}
+2026-03-03 17:02:42 - __main__ - INFO - [dashboard] rendered HTML preview: <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polymarket Trading Dashboard</title>
+  <link rel="sty
+2026-03-03 17:03:21 - __main__ - INFO - [dashboard] rendering dashboard.html from C:\Users\42097\VS_projects\polymarket_trader\web\templates
+2026-03-03 17:03:21 - __main__ - INFO - [dashboard] portfolio: {'initial_capital': 100000, 'current_cash': 100000, 'positions_value': 0, 'total_portfolio_value': 100000, 'total_unrealized_pnl': 0, 'total_return_percent': 0.0, 'leverage': 0.0, 'open_positions': 0, 'total_trades': 0}
+2026-03-03 17:03:21 - __main__ - INFO - [dashboard] rendered HTML preview: <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polymarket Trading Dashboard</title>
+  <link rel="sty
+2026-03-03 17:03:33 - __main__ - INFO - Scheduler stopped
+2026-03-03 17:03:33 - __main__ - INFO - [dashboard] rendering dashboard.html from C:\Users\42097\VS_projects\polymarket_trader\web\templates
+2026-03-03 17:03:33 - __main__ - INFO - [dashboard] portfolio: {'initial_capital': 100000, 'current_cash': 100000, 'positions_value': 0, 'total_portfolio_value': 100000, 'total_unrealized_pnl': 0, 'total_return_percent': 0.0, 'leverage': 0.0, 'open_positions': 0, 'total_trades': 0}
+2026-03-03 17:03:33 - __main__ - INFO - [dashboard] rendered HTML preview: <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polymarket Trading Dashboard</title>
+  <link rel="sty
+2026-03-03 17:06:43 - __main__ - INFO - [dashboard] rendering dashboard.html from C:\Users\42097\VS_projects\polymarket_trader\web\templates
+2026-03-03 17:06:43 - __main__ - INFO - [dashboard] portfolio: {'initial_capital': 100000, 'current_cash': 100000, 'positions_value': 0, 'total_portfolio_value': 100000, 'total_unrealized_pnl': 0, 'total_return_percent': 0.0, 'leverage': 0.0, 'open_positions': 0, 'total_trades': 0}
+2026-03-03 17:06:43 - __main__ - INFO - [dashboard] rendered HTML preview: <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polymarket Trading Dashboard</title>
+  <link rel="sty
+2026-03-03 17:07:01 - __main__ - INFO - [dashboard] rendering dashboard.html from C:\Users\42097\VS_projects\polymarket_trader\web\templates
+2026-03-03 17:07:01 - __main__ - INFO - [dashboard] portfolio: {'initial_capital': 100000, 'current_cash': 100000, 'positions_value': 0, 'total_portfolio_value': 100000, 'total_unrealized_pnl': 0, 'total_return_percent': 0.0, 'leverage': 0.0, 'open_positions': 0, 'total_trades': 0}
+2026-03-03 17:07:01 - __main__ - INFO - [dashboard] rendered HTML preview: <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polymarket Trading Dashboard</title>
+  <link rel="sty
+2026-03-03 17:12:35 - __main__ - INFO - [dashboard] rendering dashboard.html from C:\Users\42097\VS_projects\polymarket_trader\web\templates
+2026-03-03 17:12:35 - __main__ - INFO - [dashboard] portfolio: {'initial_capital': 100000, 'current_cash': 100000, 'positions_value': 0, 'total_portfolio_value': 100000, 'total_unrealized_pnl': 0, 'total_return_percent': 0.0, 'leverage': 0.0, 'open_positions': 0, 'total_trades': 0}
+2026-03-03 17:12:35 - __main__ - INFO - [dashboard] rendered HTML preview: <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polymarket Trading Dashboard</title>
+  <link rel="sty
+2026-03-03 17:21:00 - __main__ - INFO - [dashboard] rendering dashboard.html from C:\Users\42097\VS_projects\polymarket_trader\web\templates
+2026-03-03 17:21:00 - __main__ - INFO - [dashboard] portfolio: {'initial_capital': 100000, 'current_cash': 100000, 'positions_value': 0, 'total_portfolio_value': 100000, 'total_unrealized_pnl': 0, 'total_return_percent': 0.0, 'leverage': 0.0, 'open_positions': 0, 'total_trades': 0}
+2026-03-03 17:21:00 - __main__ - INFO - [dashboard] rendered HTML preview: <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polymarket Trading Dashboard</title>
+  <link rel="sty
+2026-03-03 17:23:28 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 17:23:28 - __main__ - INFO - Scheduler started
+2026-03-03 17:26:09 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 17:26:09 - __main__ - INFO - Scheduler started
+2026-03-03 17:26:48 - __main__ - ERROR - [TEST] Force trade error: 'Market' object has no attribute 'market_id'
+2026-03-03 17:49:24 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 17:49:24 - __main__ - INFO - Scheduler started
+2026-03-03 17:49:57 - __main__ - INFO - [TEST] Forcing trade execution: Signal: YES @ $0.319 (Confidence: 85.00%) - STRONG
+2026-03-03 17:52:13 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 17:52:13 - __main__ - INFO - Scheduler started
+2026-03-03 17:53:05 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 17:53:05 - __main__ - INFO - Scheduler started
+2026-03-03 17:53:36 - __main__ - INFO - [TEST] Forcing trade execution: Signal: YES @ $0.359 (Confidence: 85.00%) - STRONG
+2026-03-03 17:54:04 - __main__ - INFO - [TEST] Forcing trade execution: Signal: YES @ $0.359 (Confidence: 85.00%) - STRONG
+2026-03-03 17:56:23 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 17:56:23 - __main__ - INFO - Scheduler started
+2026-03-03 17:57:01 - __main__ - INFO - [TEST] Forcing trade execution: Signal: YES @ $0.359 (Confidence: 85.00%) - STRONG
+2026-03-03 17:57:59 - __main__ - INFO - [TEST] Forcing trade execution: Signal: YES @ $0.359 (Confidence: 85.00%) - STRONG
+2026-03-03 17:59:01 - __main__ - INFO - [dashboard] rendering dashboard.html from C:\Users\42097\VS_projects\polymarket_trader\web\templates
+2026-03-03 17:59:01 - __main__ - INFO - [dashboard] portfolio: {'initial_capital': 100000, 'current_cash': 96292.6, 'positions_value': 3700.0, 'total_portfolio_value': 99992.6, 'total_unrealized_pnl': 0, 'total_return_percent': -0.01, 'leverage': 0.04, 'open_positions': 1, 'total_trades': 1}
+2026-03-03 17:59:10 - __main__ - INFO - [dashboard] rendering dashboard.html from C:\Users\42097\VS_projects\polymarket_trader\web\templates
+2026-03-03 17:59:10 - __main__ - INFO - [dashboard] portfolio: {'initial_capital': 100000, 'current_cash': 96292.6, 'positions_value': 3700.0, 'total_portfolio_value': 99992.6, 'total_unrealized_pnl': 0, 'total_return_percent': -0.01, 'leverage': 0.04, 'open_positions': 1, 'total_trades': 1}
+2026-03-03 17:59:12 - __main__ - INFO - [dashboard] rendering dashboard.html from C:\Users\42097\VS_projects\polymarket_trader\web\templates
+2026-03-03 17:59:12 - __main__ - INFO - [dashboard] portfolio: {'initial_capital': 100000, 'current_cash': 96292.6, 'positions_value': 3700.0, 'total_portfolio_value': 99992.6, 'total_unrealized_pnl': 0, 'total_return_percent': -0.01, 'leverage': 0.04, 'open_positions': 1, 'total_trades': 1}
+2026-03-03 18:00:59 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 18:00:59 - __main__ - INFO - Scheduler started
+2026-03-03 18:01:02 - __main__ - INFO - [dashboard] rendering dashboard.html from C:\Users\42097\VS_projects\polymarket_trader\web\templates
+2026-03-03 18:01:02 - __main__ - INFO - [dashboard] portfolio: {'initial_capital': 100000, 'current_cash': 96292.6, 'positions_value': 3700.0, 'total_portfolio_value': 99992.6, 'total_unrealized_pnl': 0, 'total_return_percent': -0.01, 'leverage': 0.04, 'open_positions': 1, 'total_trades': 1}
+2026-03-03 18:01:25 - __main__ - INFO - [dashboard] rendering dashboard.html from C:\Users\42097\VS_projects\polymarket_trader\web\templates
+2026-03-03 18:01:25 - __main__ - INFO - [dashboard] portfolio: {'initial_capital': 100000, 'current_cash': 96292.6, 'positions_value': 3700.0, 'total_portfolio_value': 99992.6, 'total_unrealized_pnl': 0, 'total_return_percent': -0.01, 'leverage': 0.04, 'open_positions': 1, 'total_trades': 1}
+2026-03-03 18:01:26 - __main__ - INFO - [dashboard] rendering dashboard.html from C:\Users\42097\VS_projects\polymarket_trader\web\templates
+2026-03-03 18:01:26 - __main__ - INFO - [dashboard] portfolio: {'initial_capital': 100000, 'current_cash': 96292.6, 'positions_value': 3700.0, 'total_portfolio_value': 99992.6, 'total_unrealized_pnl': 0, 'total_return_percent': -0.01, 'leverage': 0.04, 'open_positions': 1, 'total_trades': 1}
+2026-03-03 18:01:58 - __main__ - INFO - [scheduler] performing periodic signal check
+2026-03-03 18:01:58 - __main__ - INFO - Scheduler started
+2026-03-03 18:02:00 - __main__ - INFO - [dashboard] rendering dashboard.html from C:\Users\42097\VS_projects\polymarket_trader\web\templates
+2026-03-03 18:02:00 - __main__ - INFO - [dashboard] portfolio: {'initial_capital': 100000, 'current_cash': 100000, 'positions_value': 0, 'total_portfolio_value': 100000, 'total_unrealized_pnl': 0, 'total_return_percent': 0.0, 'leverage': 0.0, 'open_positions': 0, 'total_trades': 0}
+2026-03-03 18:02:00 - __main__ - INFO - [dashboard] rendered HTML preview: <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polymarket Trading Dashboard</title>
+  <link rel="sty
+2026-03-03 18:02:36 - __main__ - INFO - [dashboard] rendering dashboard.html from C:\Users\42097\VS_projects\polymarket_trader\web\templates
+2026-03-03 18:02:36 - __main__ - INFO - [dashboard] portfolio: {'initial_capital': 100000, 'current_cash': 100000, 'positions_value': 0, 'total_portfolio_value': 100000, 'total_unrealized_pnl': 0, 'total_return_percent': 0.0, 'leverage': 0.0, 'open_positions': 0, 'total_trades': 0}
+2026-03-03 18:02:36 - __main__ - INFO - [dashboard] rendered HTML preview: <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polymarket Trading Dashboard</title>
+  <link rel="sty
+2026-03-03 18:03:08 - __main__ - INFO - [dashboard] rendering dashboard.html from C:\Users\42097\VS_projects\polymarket_trader\web\templates
+2026-03-03 18:03:08 - __main__ - INFO - [dashboard] portfolio: {'initial_capital': 100000, 'current_cash': 100000, 'positions_value': 0, 'total_portfolio_value': 100000, 'total_unrealized_pnl': 0, 'total_return_percent': 0.0, 'leverage': 0.0, 'open_positions': 0, 'total_trades': 0}
+2026-03-03 18:03:08 - __main__ - INFO - [dashboard] rendered HTML preview: <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polymarket Trading Dashboard</title>
+  <link rel="sty
+2026-03-03 18:03:14 - __main__ - INFO - [dashboard] rendering dashboard.html from C:\Users\42097\VS_projects\polymarket_trader\web\templates
+2026-03-03 18:03:14 - __main__ - INFO - [dashboard] portfolio: {'initial_capital': 100000, 'current_cash': 100000, 'positions_value': 0, 'total_portfolio_value': 100000, 'total_unrealized_pnl': 0, 'total_return_percent': 0.0, 'leverage': 0.0, 'open_positions': 0, 'total_trades': 0}
+2026-03-03 18:03:14 - __main__ - INFO - [dashboard] rendered HTML preview: <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polymarket Trading Dashboard</title>
+  <link rel="sty

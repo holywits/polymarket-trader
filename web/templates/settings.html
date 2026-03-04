@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings - Polymarket Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <style>
+    .form-group { margin-bottom: 20px; }
+    .form-label { display: block; margin-bottom: 8px; font-weight: 600; color: var(--text-primary); }
+    .form-input { width: 100%; padding: 10px 12px; border: 1px solid var(--border-color); border-radius: 6px; font-size: 14px; }
+    .form-input:focus { outline: none; border-color: var(--primary-color); box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.1); }
+    .settings-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+    .settings-section { padding: 20px; background: var(--bg-light); border-radius: 8px; border-left: 4px solid var(--primary-color); }
+    .settings-section-title { font-size: 14px; text-transform: uppercase; font-weight: 700; color: var(--text-primary); margin-bottom: 16px; letter-spacing: 0.5px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>System Settings</h1>
+      <p class="header-subtitle">Adjust trading parameters and system configuration</p>
+    </header>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        <div class="messages">
+          {% for category, message in messages %}
+            <div class="alert alert-{{ 'success' if category == 'message' else 'error' }}">
+              {{ message }}
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endwith %}
+
+    <form method="POST" class="card">
+      <div class="card-header">
+        <h2 class="card-title">Configuration Parameters</h2>
+      </div>
+      <div class="settings-grid">
+        <div class="settings-section">
+          <div class="settings-section-title">Trading</div>
+          {% for key, value in settings.items() %}
+            {% if key in ['INITIAL_PORTFOLIO_VALUE', 'MIN_TRADE_SIZE', 'MAX_TRADE_SIZE', 'MAX_POSITION_SIZE', 'DEFAULT_LEVERAGE'] %}
+              <div class="form-group">
+                <label class="form-label">{{ key.replace('_', ' ').title() }}</label>
+                <input type="number" name="{{ key }}" class="form-input" value="{{ value }}" step="0.01">
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+        <div class="settings-section">
+          <div class="settings-section-title">Risk</div>
+          {% for key, value in settings.items() %}
+            {% if key in ['MAX_DAILY_LOSS_PERCENT', 'MAX_DATE_DRAWDOWN_PERCENT', 'STOP_LOSS_PERCENT', 'TAKE_PROFIT_PERCENT'] %}
+              <div class="form-group">
+                <label class="form-label">{{ key.replace('_', ' ').title() }}</label>
+                <input type="number" name="{{ key }}" class="form-input" value="{{ value }}" step="0.01">
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+        <div class="settings-section">
+          <div class="settings-section-title">Analytics</div>
+          {% for key, value in settings.items() %}
+            {% if key in ['MIN_WINNING_RATE', 'TOP_USERS_COUNT'] %}
+              <div class="form-group">
+                <label class="form-label">{{ key.replace('_', ' ').title() }}</label>
+                <input type="number" name="{{ key }}" class="form-input" value="{{ value }}" step="0.01">
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+        <div class="settings-section">
+          <div class="settings-section-title">Scheduler</div>
+          {% for key, value in settings.items() %}
+            {% if key in ['SCHEDULER_INTERVAL_SECONDS'] %}
+              <div class="form-group">
+                <label class="form-label">{{ key.replace('_', ' ').title() }}</label>
+                <input type="number" name="{{ key }}" class="form-input" value="{{ value }}" step="1">
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+      <div class="btn-group">
+        <button type="submit" class="btn btn-success">Save Changes</button>
+        <a href="/" class="btn btn-outline">Back to Dashboard</a>
+      </div>
+    </form>
+</body>
+</html>
